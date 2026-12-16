@@ -12,9 +12,11 @@ export function freezeTime(at: Date = FIXED_NOW) {
   vi.setSystemTime(at)
 }
 
+/** Renders into `<div id="root">`, as index.html does, so the modal can make the page behind it inert. */
 export function renderWithUser(ui: ReactElement) {
   const user = userEvent.setup()
-  return { user, ...render(ui) }
+  const container = document.body.appendChild(Object.assign(document.createElement('div'), { id: 'root' }))
+  return { user, ...render(ui, { container }) }
 }
 
 export type User = ReturnType<typeof userEvent.setup>

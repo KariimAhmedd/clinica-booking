@@ -58,7 +58,11 @@ export function useFocusTrap(containerRef: RefObject<HTMLElement | null>, active
     document.addEventListener('keydown', onKeyDown)
     return () => {
       document.removeEventListener('keydown', onKeyDown)
-      if (previouslyFocused?.isConnected) previouslyFocused.focus({ preventScroll: true })
+      // Wait until the other effects have cleaned up: the page behind the modal is still
+      // `inert` at this moment, and browsers ignore focus() on inert elements.
+      queueMicrotask(() => {
+        if (previouslyFocused?.isConnected) previouslyFocused.focus({ preventScroll: true })
+      })
     }
   }, [active, containerRef])
 }

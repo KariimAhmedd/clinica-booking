@@ -106,9 +106,10 @@ describe('Booking an appointment', () => {
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
     expect(second.bookButton).toHaveFocus()
 
-    await openFirstBooking(user)
+    const third = await openFirstBooking(user)
     await user.click(screen.getByTestId('dialog-backdrop'))
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument()
+    expect(third.bookButton).toHaveFocus()
   })
 
   it('keeps focus inside the dialog and supports arrow keys in the day picker', async () => {
