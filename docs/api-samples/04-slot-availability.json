@@ -1,0 +1,1899 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.medcare.ae/search-service/api/slot/availibility?q=doctorHisId:aashim.kukreja:startTime:2026-12-16$,2027-03-15",
+    "headers": {
+      "client-id": "web",
+      "authorization": "guest-token <GUEST_TOKEN>",
+      "source": "MEDCARE",
+      "referer": "https://booking.medcare.ae/",
+      "platform": "web",
+      "origin": "https://booking.medcare.ae"
+    }
+  },
+  "status": 200,
+  "response": {
+    "facility": [
+      {
+        "facilityRegistrationNumber": "TM",
+        "slotAvailability": [
+          {
+            "date": "2026-12-16",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-17",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-18",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-19",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-20",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-21",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-22",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 8,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-23",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 11,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-24",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 18,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-25",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-26",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-27",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-28",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-29",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-30",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-31",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 18,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-01",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-02",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-03",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-04",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-05",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 10,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-06",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-07",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 17,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-08",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-09",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-10",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-11",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-12",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 11,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-13",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-14",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 18,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-15",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-16",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-17",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-18",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-19",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-20",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-21",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 18,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-22",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-23",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-24",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-25",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-26",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-27",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-28",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 18,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-29",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-30",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-31",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-01",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-02",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-02-03",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-02-04",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 18,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-02-05",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-06",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-07",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-08",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-09",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-02-10",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-02-11",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 18,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-02-12",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-13",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-14",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-15",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-16",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-17",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-18",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-19",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-20",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-21",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-22",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-23",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-24",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-25",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-26",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-27",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-28",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-01",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-02",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-03",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-04",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-05",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-06",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-07",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-08",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-09",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-10",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-11",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-12",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-13",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-14",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-15",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          }
+        ]
+      },
+      {
+        "facilityRegistrationNumber": "WN",
+        "slotAvailability": [
+          {
+            "date": "2026-12-16",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-17",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-18",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-19",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-20",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-21",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-22",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-23",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-24",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-25",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 24,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-26",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 26,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-27",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-28",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2026-12-29",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 18,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-30",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 14,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2026-12-31",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-01",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-02",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-03",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-04",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-05",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-06",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 12,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-07",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-08",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-09",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-10",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-11",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-12",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-13",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 16,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-14",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-15",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-16",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-17",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-18",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-19",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-20",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 16,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-21",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-22",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-23",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-24",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-25",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-26",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-27",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": true,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 16,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": [
+              "offline"
+            ]
+          },
+          {
+            "date": "2027-01-28",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-29",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-30",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-01-31",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-01",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-02",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-03",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-04",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-05",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-06",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-07",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-08",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-09",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-10",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-11",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-12",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-13",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-14",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-15",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-16",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-17",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-18",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-19",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-20",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-21",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-22",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-23",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-24",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-25",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-26",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-27",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-02-28",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-01",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-02",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-03",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-04",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-05",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-06",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-07",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-08",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-09",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-10",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-11",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-12",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-13",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-14",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          },
+          {
+            "date": "2027-03-15",
+            "availableOnlineSlots": false,
+            "availableOfflineSlots": false,
+            "availableWalkInSlots": false,
+            "numberOfOnlineSlots": 0,
+            "numberOfOfflineSlots": 0,
+            "numberOfWalkInSlots": 0,
+            "slotTypeAvailabilityOrder": []
+          }
+        ]
+      }
+    ],
+    "slotNotAvailableMessage": "Doctor is not available",
+    "slotNotAvailableImageURL": "https://uaeastersearchprodaf4b.z1.web.core.windows.net/images/no_slot_found.svg",
+    "allowedNumberOfDays": 30,
+    "anySlotAvailable": true
+  }
+}

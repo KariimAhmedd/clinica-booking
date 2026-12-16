@@ -1,0 +1,163 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.medcare.ae/search-service/api/doctor/detail/286?lat=25.2597889&lon=55.2912179",
+    "headers": {
+      "client-id": "web",
+      "authorization": "guest-token <GUEST_TOKEN>",
+      "source": "MEDCARE",
+      "referer": "https://booking.medcare.ae/",
+      "platform": "web",
+      "origin": "https://booking.medcare.ae"
+    }
+  },
+  "status": 200,
+  "response": {
+    "data": [
+      {
+        "name": "Dr. Aashim Kukreja",
+        "displayName": "Dr. Aashim Kukreja",
+        "id": "286",
+        "gender": "Female",
+        "displayGender": "Female",
+        "consultation": [
+          "offline"
+        ],
+        "specialization": "Dermatology",
+        "displaySpecialization": "Dermatology",
+        "facility": [
+          "Jumeirah, Medcare Medical Centre",
+          "Meadows, Medcare Medical Centre"
+        ],
+        "displayFacility": [
+          "Jumeirah, Medcare Medical Centre",
+          "Meadows, Medcare Medical Centre"
+        ],
+        "facilityDetails": [
+          {
+            "id": "26",
+            "name": "Meadows, Medcare Medical Centre",
+            "displayName": "Meadows, Medcare Medical Centre",
+            "area": "Meadows",
+            "clinicType": "Multi-Specialty Clinic",
+            "distanceInKm": 25.6,
+            "offlineSlot": {
+              "appointmentMode": [
+                "offline"
+              ],
+              "endTime": "2026-12-22T07:00:00Z",
+              "startTime": "2026-12-22T06:40:00Z",
+              "slotId": "19039332"
+            },
+            "facilityRegistrationNumber": "TM",
+            "facilityHisId": "TM",
+            "doctorHisId": "aashim.kukreja",
+            "address": "The Meadows Village - 1st Floor, Emaar Living - Dubai",
+            "displayAddress": "The Meadows Village - 1st Floor, Emaar Living - Dubai",
+            "servicesOffered": [],
+            "specialties": [],
+            "latitude": 25.0638257,
+            "longitude": 55.1576339,
+            "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Meadows_Outdoor_DvclaKw.jpg",
+            "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Meadows_Outdoor_yLvkijq.jpg",
+            "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Meadows_Outdoor_DvclaKw.jpg",
+            "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Meadows_Outdoor_yLvkijq.jpg",
+            "contact": "8006332273",
+            "specialityDetails": [],
+            "areaCode": "+971",
+            "province": "Dubai",
+            "facilityType": "clinic"
+          },
+          {
+            "id": "14",
+            "name": "Jumeirah, Medcare Medical Centre",
+            "displayName": "Jumeirah, Medcare Medical Centre",
+            "area": "Umm Suqeim 1, Jumeirah, Dubai",
+            "clinicType": "Multi-Specialty Clinic",
+            "distanceInKm": 13.1,
+            "offlineSlot": {
+              "appointmentMode": [
+                "offline"
+              ],
+              "endTime": "2026-12-23T06:15:00Z",
+              "startTime": "2026-12-23T06:00:00Z",
+              "slotId": "19074568"
+            },
+            "facilityRegistrationNumber": "WN",
+            "facilityHisId": "WN",
+            "doctorHisId": "aashim.kukreja",
+            "address": "Medcare Building - Jumeirah Beach Rd - Umm Suqeim - Umm Suqeim 1 - Dubai",
+            "displayAddress": "Medcare Building - Jumeirah Beach Rd - Umm Suqeim - Umm Suqeim 1 - Dubai",
+            "servicesOffered": [],
+            "specialties": [],
+            "latitude": 25.1655359,
+            "longitude": 55.2130454,
+            "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Jumeirah_-_Outdoor_7Q85BhB.jpg",
+            "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Jumeirah_-_Outdoor_3q4YSdx.jpg",
+            "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Jumeirah_-_Outdoor_7Q85BhB.jpg",
+            "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Jumeirah_-_Outdoor_3q4YSdx.jpg",
+            "contact": "8006332273",
+            "specialityDetails": [],
+            "areaCode": "+971",
+            "province": "Dubai",
+            "facilityType": "clinic"
+          }
+        ],
+        "languages": [
+          "Urdu",
+          "Arabic",
+          "English",
+          "Punjabi"
+        ],
+        "displayLanguages": [
+          "Urdu",
+          "Arabic",
+          "English",
+          "Punjabi"
+        ],
+        "uriPath": "dermatology",
+        "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_XEkDgEb._Aashim_Singh_Kukreja.jpg",
+        "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_wAeBWML._Aashim_Singh_Kukreja.jpg",
+        "newDoctor": false,
+        "specializations": [
+          "Dermatology & Aesthetics",
+          "Specialist Dermatology & Aesthetics"
+        ],
+        "displaySpecializations": [
+          "Dermatology & Aesthetics",
+          "Specialist Dermatology & Aesthetics"
+        ],
+        "services": [
+          "<p>Fillers, Botox Threads | Acne | Pigmentation | Skin Infections | Photoageing | Photodamage | Early Ageing | Wrinkling | Mesotherapy &amp; PRP | Botox for Excessive Sweating | Hair Loss |Moles &amp; Benign Skin Tumours | Liquid Rhinoplasty | Atopic Dermatitis | Eczema &amp; Hand Dermatitis | Double Chin Correction | Psoriasis</p>"
+        ],
+        "displayServices": [
+          "<p>Fillers, Botox Threads | Acne | Pigmentation | Skin Infections | Photoageing | Photodamage | Early Ageing | Wrinkling | Mesotherapy &amp; PRP | Botox for Excessive Sweating | Hair Loss |Moles &amp; Benign Skin Tumours | Liquid Rhinoplasty | Atopic Dermatitis | Eczema &amp; Hand Dermatitis | Double Chin Correction | Psoriasis</p>"
+        ],
+        "qualifications": [
+          "<p>MBBS from Lady Hardinge Medical College",
+          "IndiaMD in Dermatology",
+          "Venerology and Leprology from Lady Hardinge Medical College",
+          "IndiaMasters in Facial Aesthetics from American Academy of Aesthetic Medicine</p>"
+        ],
+        "displayQualifications": [
+          "<p>MBBS from Lady Hardinge Medical College",
+          "IndiaMD in Dermatology",
+          "Venerology and Leprology from Lady Hardinge Medical College",
+          "IndiaMasters in Facial Aesthetics from American Academy of Aesthetic Medicine</p>"
+        ],
+        "facilityAddresses": [],
+        "displayFacilityAddresses": [],
+        "introductionText": "<p>Dr. Aashim Singh Kukreja is a Specialist Dermatologist working in the Dermatology and Aesthetics Department at the Jumeirah and Meadows branches of Medcare Medical Centre. She completed her MBBS and MD in Dermatology, Venereology, and Leprology from Lady Hardinge Medical College, India. She also holds a Master&rsquo;s degree in Facial Aesthetics from the American Academy of Aesthetic Medicine.</p>\r\n\r\n<p>During the early years of her career, Dr. Kukreja worked as a Senior Resident Dermatologist and Dermatosurgeon at the renowned All India Institute of Medical Sciences in New Delhi, India. She also practised as a Consultant Dermatologist and Aesthetician at Kubba Skin Clinic in New Delhi. She later moved to Dubai, where she worked as a Specialist Dermatologist at Galadari Derma Clinic.</p>\r\n\r\n<p>Dr. Kukreja&rsquo;s exemplary credentials include memberships in the American Academy of Aesthetic Medicine, Dermatology and Aesthetic Surgery International League (DASIL), Association of Cutaneous Surgeons of India (ACSI), Indian Association of Dermatologists, Venereologists and Leprologists (IADVL), and the Nail Society of India. She is a founding member of the IADVL Yuva Cell and a reviewer for the International Journal of Dermatology and the Indian Journal of Dermatology, Venereology and Leprology.</p>\r\n\r\n<p>Dr. Kukreja has successfully treated several medical dermatology conditions, including acne in adolescents and adults, hormonal acne, pigmentation concerns such as melasma, post-inflammatory hyperpigmentation, freckles, acanthosis nigricans, and ageing-related skin concerns. She also treats skin infections such as herpes, chickenpox, folliculitis, furunculosis, ringworm, scabies, and lice, as well as alopecia, which may be autoimmune or hormonal in nature. Her expertise also includes eczema, hand dermatitis, and psoriasis. She uses Botox to treat excessive sweating of the palms, soles, and underarms.</p>\r\n\r\n<p>In aesthetic dermatology, Dr. Kukreja is proficient in several procedures, including Botox for the face and neck, fillers for the face, lips, and hands, thread lifts for non-surgical facelifts and rejuvenation, microneedling, PRP, liquid rhinoplasty, mesotherapy, PRP for the face and hair, and double chin correction. She has also treated skin concerns such as photoageing, photodamage, early signs of ageing, wrinkles, moles, and benign skin tumours.</p>\r\n\r\n<p>Dr. Kukreja is an expert dermatosurgeon and has performed mole and cyst excisions, nail surgeries, and scar repairs. Her areas of expertise also include paediatric and endocrinological dermatology.</p>\r\n\r\n<p>Outside of work, Dr. Kukreja enjoys singing, painting, and playing the guitar and ukulele. She keeps fit by visiting the gym regularly and practising yoga. She speaks English, Hindi, Punjabi, and Urdu fluently and is also learning Arabic.</p>",
+        "subtitle": "Specialist Dermatology & Aesthetics",
+        "displaySubtitle": "Specialist Dermatology & Aesthetics",
+        "favorite": false
+      }
+    ],
+    "currentUri": "/api/doctor/detail/286?lat=25.2597889&lon=55.2912179",
+    "resultSize": 1,
+    "page": 0,
+    "pageSize": 10,
+    "totalPages": 1,
+    "totalItems": 1
+  }
+}

@@ -1,0 +1,2251 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://api.medcare.ae/search-service/api/search?q=&lat=25.2597889&lon=55.2912179&page=1&pageSize=12&sort=no&includeDoctors=true&includeFacets=true&includeSpeciality=false&includeFacility=false",
+    "headers": {
+      "authorization": "guest-token <GUEST_TOKEN>",
+      "referer": "https://booking.medcare.ae/",
+      "client-id": "web",
+      "source": "MEDCARE",
+      "platform": "web",
+      "origin": "https://booking.medcare.ae"
+    }
+  },
+  "status": 200,
+  "response": {
+    "doctors": {
+      "data": [
+        {
+          "name": "Dr. Duaa Abdulmohsen",
+          "displayName": "Dr. Duaa Abdulmohsen",
+          "id": "6",
+          "gender": "Female",
+          "displayGender": "Female",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Dermatology",
+          "displaySpecialization": "Dermatology",
+          "facility": [
+            "Medcare Women And Children Hospital",
+            "Medcare Hospital Al Safa"
+          ],
+          "displayFacility": [
+            "Medcare Women And Children Hospital",
+            "Medcare Hospital Al Safa"
+          ],
+          "facilityDetails": [
+            {
+              "id": "6",
+              "name": "Medcare Women And Children Hospital",
+              "displayName": "Medcare Women And Children Hospital",
+              "area": "Al Safa, Dubai",
+              "clinicType": "Multi Speciality Hospital",
+              "distanceInKm": 12.6,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-18T05:00:00Z",
+                "startTime": "2026-12-17T05:00:00Z",
+                "slotId": "20881987"
+              },
+              "facilityRegistrationNumber": "WC",
+              "facilityHisId": "WC",
+              "doctorHisId": "duaa.abdulmohsen",
+              "address": "Beside Manara Services Centre Sheikh Zayed Road - Dubai",
+              "displayAddress": "Beside Manara Services Centre Sheikh Zayed Road - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.1611311,
+              "longitude": 55.230585,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MWCH_Signage_En_copy_2_yfYF5bV.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MWCH_Signage_En_copy_2_pAS8wwi.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MWCH_Signage_En_copy_2_yfYF5bV.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MWCH_Signage_En_copy_2_pAS8wwi.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            },
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-18T06:20:00Z",
+                "startTime": "2026-12-18T06:00:00Z",
+                "slotId": "18915322"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "duaa.abdulmohsen",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "Arabic",
+            "English"
+          ],
+          "displayLanguages": [
+            "Arabic",
+            "English"
+          ],
+          "uriPath": "dermatology",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_f9TWOqz._Duaa_Abdulmohsen_Mohamed_Profile_252x252.png",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/dr_duaa_exxZ48r.jpg",
+          "newDoctor": false,
+          "specializations": [
+            "Dermatology & Aesthetics",
+            "Specialist Dermatology"
+          ],
+          "displaySpecializations": [
+            "Dermatology & Aesthetics",
+            "Specialist Dermatology"
+          ],
+          "services": [
+            "<p>Acne, acne scars | Face fillers, body fillers, neck, hands, buttocks | Nails diseases | Excess sweating and hyperhidrosis | Skin rejuvenation, non-surgical face lift, skin boosters | Wrinkle treatments and Botox | Sculptra (PLLA) | Radiesse (calcium filler) | Hair diseases, hair loss | Mesotherapy, Exosomes for skin and hair | Hyperpigmentation and skin pigment disorders | Skin allergies, diseases and infections | Cryocautery, electrocautery for cyst removal | Skin and genital warts treatment</p>"
+          ],
+          "displayServices": [
+            "<p>Acne, acne scars | Face fillers, body fillers, neck, hands, buttocks | Nails diseases | Excess sweating and hyperhidrosis | Skin rejuvenation, non-surgical face lift, skin boosters | Wrinkle treatments and Botox | Sculptra (PLLA) | Radiesse (calcium filler) | Hair diseases, hair loss | Mesotherapy, Exosomes for skin and hair | Hyperpigmentation and skin pigment disorders | Skin allergies, diseases and infections | Cryocautery, electrocautery for cyst removal | Skin and genital warts treatment</p>"
+          ],
+          "qualifications": [
+            "<p>MBBCh from the Misr University for Science and Technology",
+            "Cairo",
+            "Egypt",
+            "Board Certified Dermatologist",
+            "Venereologist (MSc) from Arab board of Health Specialties in Dermatology and Venereology",
+            "Master&#39;s Degree in Clinical Dermatology from Cardiff University",
+            "Master&#39;s Degree in Cosmetic Medicine from the University of South Wales</p>"
+          ],
+          "displayQualifications": [
+            "<p>MBBCh from the Misr University for Science and Technology",
+            "Cairo",
+            "Egypt",
+            "Board Certified Dermatologist",
+            "Venereologist (MSc) from Arab board of Health Specialties in Dermatology and Venereology",
+            "Master&#39;s Degree in Clinical Dermatology from Cardiff University",
+            "Master&#39;s Degree in Cosmetic Medicine from the University of South Wales</p>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Dr. Duaa Abdulmohsen Mohamed is a Specialist Dermatologist in the Department of Dermatology and Aesthetics at Medcare Hospital Al Safa ; Medcare Women ; Children Hospital.</p>\r\n\r\n<p>She completed her MBBCh from the Misr University for Science and Technology (MUST) in Cairo, Egypt. She is a Board-Certified Dermatologist and Venereologist from the Arab Board of Health Specialties in Dermatology and Venereology. She also holds a Master&#39;s Degree in Clinical Dermatology from Cardiff University (UK) and another in Cosmetic Medicine from the University Of South Wales (UK).</p>\r\n\r\n<p>She believes in keeping abreast of the latest procedures and techniques in her field. She has done an Advanced Threads Diploma and an Advanced Filler Diploma from the American Association for Continuous Education. She is a member of the International Academy of Aesthetics, the Bahrain Dermatology Association and the Emirates Dermatology Society.</p>\r\n\r\n<p>Dr. Mohamed commenced her career as a Resident Doctor with the Bahrain Defence Force Hospital in Bahrain, then the University Hospital of Wales, UK followed by a long spell as a Dermatology Resident in the Bahrain Government Hospitals under the Ministry of Health in Bahrain.</p>\r\n\r\n<p>Having acquired rich experience in Dermatology and Cosmetics, she joined Royal Bahrain Hospital and KIMS Healthcare Management Ltd as a Specialist Dermatologist. During this time, she also worked part-time at the Arabian Gulf University, Bahrain as a Tutor as well as at the Karisma Medical Center in Bahrain.</p>\r\n\r\n<p>Subsequently, she moved to the UAE, where she joined Quttainah Specialized Hospital and then American Hospital Dubai as a Specialist Dermatologist.</p>\r\n\r\n<p>Dr.Duaah Mohamed diagnoses and treats conditions that affect the hair, skin, and nails. She is proficient in treating acne, acne scars, excess sweating and hyperhidrosis, hair diseases, hair loss, hyperpigmentation, skin pigment disorders, skin allergies, diseases and infections, nail diseases and removal of skin and genital warts.</p>\r\n\r\n<p>She uses a variety of cosmetic procedures like face fillers, body fillers for the neck, hands and buttocks, skin boosters, Sculptra (PLLA), Radiesse (calcium filler), Mesotherapy and Exosomes for skin and hair. She expertly performs skin rejuvenation, non-surgical facelifts, Botox for wrinkles, laser skin treatments and, cryocautery and electrocautery for lesions removal.</p>\r\n\r\n<p>She believes in fitness, nutrition and longevity, enjoys travelling and in her spare time, plays tennis and runs. She speaks Arabic and English.</p>",
+          "subtitle": "Specialist Dermatology",
+          "displaySubtitle": "Specialist Dermatology",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Eiman Al Khatib",
+          "displayName": "Dr. Eiman Al Khatib",
+          "id": "104",
+          "gender": "Female",
+          "displayGender": "Female",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Oncology",
+          "displaySpecialization": "Oncology",
+          "facility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "facilityDetails": [
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-21T13:30:00Z",
+                "startTime": "2026-12-21T13:00:00Z",
+                "slotId": "19014438"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "eiman.alkhatib",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "Arabic",
+            "English"
+          ],
+          "displayLanguages": [
+            "Arabic",
+            "English"
+          ],
+          "uriPath": "oncology",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_eeCN2OL._Eiman_Al_Khutib_copy.jpg",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_eLb3sD5._Eiman_Al_Khutib_copy.jpg",
+          "newDoctor": false,
+          "specializations": [
+            "Haematology",
+            "Specialist Haematology"
+          ],
+          "displaySpecializations": [
+            "Haematology",
+            "Specialist Haematology"
+          ],
+          "services": [
+            "<p>All Types Of Anaemia | All Types Of Low Platelets | Bleeding Diseases | Sickle Cell Anaemia, Thalassemia &amp; G6PD Deficiency | Blood Infections | White Blood Cell Diseases | Pre-Marriage Blood Tests</p>"
+          ],
+          "displayServices": [
+            "<p>All Types Of Anaemia | All Types Of Low Platelets | Bleeding Diseases | Sickle Cell Anaemia, Thalassemia &amp; G6PD Deficiency | Blood Infections | White Blood Cell Diseases | Pre-Marriage Blood Tests</p>"
+          ],
+          "qualifications": [
+            "<p>MB - Doctor of Medicine Diploma - Damascus University (1991).Internal Medicine Certificate - Ministry of Health in Damascus (1996).Haematology Certificate - Ministry of Health in Damascus (1999).</p>"
+          ],
+          "displayQualifications": [
+            "<p>MB - Doctor of Medicine Diploma - Damascus University (1991).Internal Medicine Certificate - Ministry of Health in Damascus (1996).Haematology Certificate - Ministry of Health in Damascus (1999).</p>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Dr. Eiman Alkhatib completed the MB degree from Damascus University and qualified for an Internal Medicine Certificate and a Haematology Certificate awarded by the Ministry of Health in Damascus.She has worked at the Thalassemia and Hemoglobinopathy Centre in Damascus, and had a long stint with Damascus Hospital.Dr. Alkhatib is the former chief of Haematology Interns Exams in Syria Board Association. She is a member of the Syrian Association of Oncology and Haematology and the Syrian Medical Association.Dr. Eiman Alkhatib&rsquo;s expertise is in treating both benign and malignant blood diseases. She works on the management of blood transfusions and possible complications, bone marrow aspiration, and bone biopsies. She is an expert at the treatment of sickle cell anaemia and thalassemia and complications. She administers haematologic treatments including chemotherapy regimens, plasmapheresis, and iron infusion.Dr. Alkhatib also takes interest in chess, fitness activities, and reading. She speaks Arabic and English.</p>",
+          "subtitle": "Specialist Haematology",
+          "displaySubtitle": "Specialist Haematology",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Elham Azad",
+          "displayName": "Dr. Elham Azad",
+          "id": "91",
+          "gender": "Female",
+          "displayGender": "Female",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Family Medicine",
+          "displaySpecialization": "Family Medicine",
+          "facility": [
+            "Medcare Hospital Al Safa",
+            "Medcare Royal Speciality Hospital"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa",
+            "Medcare Royal Speciality Hospital"
+          ],
+          "facilityDetails": [
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-20T06:15:00Z",
+                "startTime": "2026-12-20T06:00:00Z",
+                "slotId": "18976793"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "elham.azad1",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            },
+            {
+              "id": "29",
+              "name": "Medcare Royal Speciality Hospital",
+              "displayName": "Medcare Royal Speciality Hospital",
+              "area": "Al Qusais  - Dubai",
+              "distanceInKm": 9.9,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2027-01-01T12:20:00Z",
+                "startTime": "2027-01-01T12:00:00Z",
+                "slotId": "19736663"
+              },
+              "facilityRegistrationNumber": "RM",
+              "facilityHisId": "RM",
+              "doctorHisId": "elham.azad1",
+              "address": "18th St - Al Qusais - Al Qusais 2 - Dubai",
+              "displayAddress": "18th St - Al Qusais - Al Qusais 2 - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.2667112,
+              "longitude": 55.3893388,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MRSH_Night_edit_copy_chpov6J.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MRSH_Night_edit_copy_lczvhhQ.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MRSH_Night_edit_copy_b1zNUfA_SfXtv3Z.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MRSH_Night_edit_copy_b1zNUfA_WOYug9F.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "Persian",
+            "Arabic",
+            "English"
+          ],
+          "displayLanguages": [
+            "Persian",
+            "Arabic",
+            "English"
+          ],
+          "uriPath": "family-medicine",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_S4PKKhW._Elham_Ahmad_Mahjoor_Azad_Profile_252x252.png",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_shfy3yx._Elham_Ahmad_Mahjoor_Azad_Profile_252x252.png",
+          "newDoctor": false,
+          "specializations": [
+            "Family Medicine",
+            "Specialist Family Medicine"
+          ],
+          "displaySpecializations": [
+            "Family Medicine",
+            "Specialist Family Medicine"
+          ],
+          "services": [
+            "<p>Health Checkups For All|Vaccination Including Flu|All Kinds Of Health &amp; Cancer Screening|Hypertension|Diabetics|Hypercholesterolemia|Infectious Diseases|STD (Sexually Trasmitted Disease)|Allergy , Rash, And Common Skin Lesions|Pain Management|Travel Consultation|Ear, Nose, Throat And Eye Complaints|Mental Health|Adolescent Health|Female Health|Urinary Tract Infection (UTI)|Weight Management</p>"
+          ],
+          "displayServices": [
+            "<p>Health Checkups For All|Vaccination Including Flu|All Kinds Of Health &amp; Cancer Screening|Hypertension|Diabetics|Hypercholesterolemia|Infectious Diseases|STD (Sexually Trasmitted Disease)|Allergy , Rash, And Common Skin Lesions|Pain Management|Travel Consultation|Ear, Nose, Throat And Eye Complaints|Mental Health|Adolescent Health|Female Health|Urinary Tract Infection (UTI)|Weight Management</p>"
+          ],
+          "qualifications": [
+            "<ul>",
+            "<li>MBBS &amp; MD from Yerevan State Medical University in Armenia",
+            "</li>",
+            "<li>FMS: Arab Board of Health Specialization",
+            "</li>",
+            "<li>Clinical Member of Royal College of General Practitioners (MRCGP)</li>",
+            "<li>International Member of European Association of Urology (EAU)</li>",
+            "</ul>"
+          ],
+          "displayQualifications": [
+            "<ul>",
+            "<li>MBBS &amp; MD from Yerevan State Medical University in Armenia",
+            "</li>",
+            "<li>FMS: Arab Board of Health Specialization",
+            "</li>",
+            "<li>Clinical Member of Royal College of General Practitioners (MRCGP)</li>",
+            "<li>International Member of European Association of Urology (EAU)</li>",
+            "</ul>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Dr. Elham Ahmad Mahjoor Azad is a Specialist in the Department of Family Medicine at Medcare Hospital Al Safa. She obtained his MBBS and MD from the reputed Yerevan State Medical University in Armenia. She then completed her FMS from the Arab Board of Health Specialization. She is a clinical Member of Royal College of General Practitioners (MRCGP - UK) and an International Member of European Association of Urology (EAU). Besides she is also a member of the Emirates Medical Association (EMA) and the International Family Medicine.</p>\r\n\r\n<p>Dr. Elham gained her medical experience from different hospitals in various countries. Her role has included a wide spectrum of responsibilities right from the diagnosis and treatment of diseases, to providing vaccinations and screening as well as educating patients on the importance of a healthy lifestyle.</p>\r\n\r\n<p>Dr. Elham has wide experience in diagnosing and treating a wide range of medical conditions including acute illnesses, chronic diseases, urinary tract infection (UTI), ear, nose, throat and eye complaints, allergies, rash, common skin lesions and injuries. She prescribes medications, orders diagnostic tests, and provides referrals to sub-specialists when necessary, looks at Lab result evaluation, medication refill and review, pain management, travel consultation, mental health, adolescent health, female health and couple consultations. Included in her portfolio is the General Medical Checkup for all genders and ages that covers all kinds of vaccination including flu, health screening, hypertension, diabetic, hypercholesterolemia, infectious diseases and sexually transmitted diseases (STD) and Weight management.</p>\r\n\r\n<p>She also focuses on preventive care, including regular health checkups, immunizations, and screenings for conditions such as cancer, high blood pressure, and diabetes. She educates patients on the importance of following a healthy lifestyle and development of habits such as exercise, nutrition, and stress management.</p>\r\n\r\n<p>She fluently speaks a variety of languages like Achomi (Khodmooni), Arabic, English and Persian.</p>",
+          "subtitle": "Specialist Family Medicine",
+          "displaySubtitle": "Specialist Family Medicine",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Emad Fayyad",
+          "displayName": "Dr. Emad Fayyad",
+          "id": "92",
+          "gender": "Male",
+          "displayGender": "Male",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Gastroenterology",
+          "displaySpecialization": "Gastroenterology",
+          "facility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "facilityDetails": [
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-18T06:15:00Z",
+                "startTime": "2026-12-17T06:15:00Z",
+                "slotId": "20883856"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "emad",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "English",
+            "Romanian",
+            "Arabic"
+          ],
+          "displayLanguages": [
+            "English",
+            "Romanian",
+            "Arabic"
+          ],
+          "uriPath": "gastroenterology",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_2TKQpRt._Emad_Fayyad_copy.jpg",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_KodBBsP._Emad_Fayyad_copy.jpg",
+          "newDoctor": false,
+          "specializations": [
+            "Gastroenterology",
+            "Consultant Gastroenterology"
+          ],
+          "displaySpecializations": [
+            "Gastroenterology",
+            "Consultant Gastroenterology"
+          ],
+          "services": [
+            "<p>Gastrointestinal Tract Bleeding | Inflammatory Bowel Disease (IBD) | Liver &amp; Gallbladder Diseases |tCeliac Disease |tFamilial Mediterranean Fever | Proctology Endoscopy &amp; ERCP</p>"
+          ],
+          "displayServices": [
+            "<p>Gastrointestinal Tract Bleeding | Inflammatory Bowel Disease (IBD) | Liver &amp; Gallbladder Diseases |tCeliac Disease |tFamilial Mediterranean Fever | Proctology Endoscopy &amp; ERCP</p>"
+          ],
+          "qualifications": [
+            "<p>MD General Medicine",
+            "Romania.MBChB Gastroenterology",
+            "Romania.Jordan Board Certified in Gastroenterology.</p>"
+          ],
+          "displayQualifications": [
+            "<p>MD General Medicine",
+            "Romania.MBChB Gastroenterology",
+            "Romania.Jordan Board Certified in Gastroenterology.</p>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>A gastroenterology specialist, Dr. Emad Fayyad completed his Bachelors and Masters from Romania, and has also qualified for the Jordan Board Certificate inGastroenterology. He has worked at Rashid Hospital in Dubai and taught at the Dubai Medical College. He has also worked at the Luliu Hatieganu University of Medicine and Pharmacy in Romania.Dr. Fayyad stays abreast with his field through his participation in a number of professional association. These are, the Emirates Society of Gastroenterology, the Jordan Society of Gastroenterology, the Romanian Society of Gastroenterology, the Romanian Society of Endoscopy, the Romanian Society of Ultrasonography, the European Society of Ultrasonography and the European Society of Endoscopic Ultrasonography.Dr. Fayyad conducts endoscopy of the upper and lower gastrointestinal tract for diagnostic and therapeutic purposes. He performs ERCP (endoscopic retrograde cholangiopancreatography), USS (ultra sonography) and EUS (endoscopic ultrasound) procedures.Dr. Fayyad still manages to make some time to pursue his passion for basketball, swimming, horse riding, and travel. He can speak with his patients in Arabic, English, and Romanian.</p>",
+          "subtitle": "Consultant Gastroenterology",
+          "displaySubtitle": "Consultant Gastroenterology",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Fadi Alnehlaoui",
+          "displayName": "Dr. Fadi Alnehlaoui",
+          "id": "122",
+          "gender": "",
+          "displayGender": "",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Oncology",
+          "displaySpecialization": "Oncology",
+          "facility": [
+            "Medcare Hospital Al Safa",
+            "Medcare Hospital Sharjah, Sheikh Saqr Al Qasimi St"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa",
+            "Medcare Hospital Sharjah, Sheikh Saqr Al Qasimi St"
+          ],
+          "facilityDetails": [
+            {
+              "id": "45",
+              "name": "Medcare Hospital Sharjah, Sheikh Saqr Al Qasimi St",
+              "displayName": "Medcare Hospital Sharjah, Sheikh Saqr Al Qasimi St",
+              "area": "Bu Danig - Hay Al Qasimiah",
+              "clinicType": "Multiple Specialties",
+              "distanceInKm": 14.7,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-23T13:20:00Z",
+                "startTime": "2026-12-23T13:00:00Z",
+                "slotId": "19552065"
+              },
+              "facilityRegistrationNumber": "SQ",
+              "facilityHisId": "SQ",
+              "doctorHisId": "fadi.alnehlaoui",
+              "address": "Sheikh Saqr Bin Khalid Al Qasimi St - Bu Danig - Hay Al Qasimiah - Sharjah",
+              "displayAddress": "Sheikh Saqr Bin Khalid Al Qasimi St - Bu Danig - Hay Al Qasimiah - Sharjah",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.34377523762987,
+              "longitude": 55.40357128074388,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MHS2_-_828_x_828_V3e1p5t.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MHS2_-_828_x_828_70SP7Fy.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MHS2_-_828_x_828_ArpfMCQ.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MHS2_-_828_x_828_oHqdLNP.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Sharjah",
+              "facilityType": "hospital"
+            },
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-27T07:20:00Z",
+                "startTime": "2026-12-27T07:00:00Z",
+                "slotId": "19230654"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "fadi.alnehlaoui",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "Arabic",
+            "English"
+          ],
+          "displayLanguages": [
+            "Arabic",
+            "English"
+          ],
+          "uriPath": "oncology",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_Fadi_Alnehlaoui_157_copy_VuqPbP4.jpg",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_Fadi_Alnehlaoui_157_copy_QCWJ519.jpg",
+          "newDoctor": false,
+          "specializations": [
+            "Oncology & General Surgery",
+            "Consultant Surgical Oncology & General Surgery"
+          ],
+          "displaySpecializations": [
+            "Oncology & General Surgery",
+            "Consultant Surgical Oncology & General Surgery"
+          ],
+          "services": [
+            "<p>Surgical Open Thyroid Disease Treatment | Endoscopic Thyroid Disease Treatment with Intervention | Breast Cancer Surgeries &amp; Reconstruction | Cancer Detection &amp; Follow-up | Laprascopic Surgery | Colorectal Cancer | Gynaecological Oncology | Hepatopancreatic Tumours &amp; Cancers | General &amp; Laparoscopic Surgery of Hernia, Gallbladder, &amp; Appendix | Gastroesophageal Tumours</p>"
+          ],
+          "displayServices": [
+            "<p>Surgical Open Thyroid Disease Treatment | Endoscopic Thyroid Disease Treatment with Intervention | Breast Cancer Surgeries &amp; Reconstruction | Cancer Detection &amp; Follow-up | Laprascopic Surgery | Colorectal Cancer | Gynaecological Oncology | Hepatopancreatic Tumours &amp; Cancers | General &amp; Laparoscopic Surgery of Hernia, Gallbladder, &amp; Appendix | Gastroesophageal Tumours</p>"
+          ],
+          "qualifications": [
+            "<p>European Board in Surgical Oncology",
+            "BelgiumSyrian Board &amp; Subspeciality in Surgical Oncology Arabic Board CABS1 in General SurgeryMaster&#39;s Degree &amp; Syrian Board in General SurgeryAdvanced Laprascopic Diploma in Hepatobiliary",
+            "University of Strasbourg",
+            "France</p>"
+          ],
+          "displayQualifications": [
+            "<p>European Board in Surgical Oncology",
+            "BelgiumSyrian Board &amp; Subspeciality in Surgical Oncology Arabic Board CABS1 in General SurgeryMaster&#39;s Degree &amp; Syrian Board in General SurgeryAdvanced Laprascopic Diploma in Hepatobiliary",
+            "University of Strasbourg",
+            "France</p>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Dr. Fadi Alnehlaoui is a Consultant in General Surgery &amp; Surgical Oncology at Medcare Hospital, Al Safa branch. After completion of his MBBS degree, Dr. Alnehlaoui obtained double Post Graduate degrees, one in General Surgery and the other in Surgical Oncology from Syria. He has also earned an MD degree from, European Board in Surgical Oncology in Belgium and an Advanced Laparoscopic Diploma in Hepatobiliary from Strasbourg in France.Dr. Alnehlaoui commenced his career as a Specialist General Surgeon in Syria Aleppo at the University Hospital, Syrian French Hospitals, Syrian Hospital, Dabbit Hospital, and Andalus Hospitals. He served as a Specialist in Surgical Oncology at Ibn Rushd Hospital, Syrian French Hospital, and Syrian Hospital. He was a Surgical Oncologist and General Surgeon, Head of the Surgical Department and Oncology Services in one of the premium hospitals in Dubai and Sharjah UAE. Dr. Alnehlaoiu had the distinction of being the CEO, Board member, and Head of the Surgical Department ; Oncology Service at the Oruan Health Group UAE. He is a member of the European Society of Surgical Oncology (ESSO), the American Society of Surgical Oncology (SSO), and the Emirates Oncology Society (EOS).Dr. Alnehlaoui&rsquo;s forte lies in the early detection of cancer, especially breast cancer, diagnosis and follow-up in oncologic cases, andthyroid and neck surgery procedures including neck dissection procedures and endoscopic TransOral thyroidectomy. He has successfully carried out gynaecological procedures including radical hysterectomy for gene cancers, abdominal and pelvic lymph node dissection, and GI and colorectal cancers. His expertise covers laparoscopic procedures to cure PancreatoHepatobiliary tumours and cancers, soft tissue tumours, and melanoma, and oncology and plastic skin procedures including plastic flaps, reconstructive surgeries, and abdominoplasty.Dr. Alnehlaoui possesses immense experience in general surgery and is well versed in all basic and advanced general and laparoscopic surgeries. These include laparoscopic and open bariatric procedures, cholecystectomy, appendectomy, hernias, and anal procedures. He has managed thyroid disease through open surgical and endoscopic procedures with intervention, breast cancer surgeries and reconstruction, and laparoscopic surgery of hernia, gallbladder, appendix, and gastroesophageal tumours.During his leisure hours, Dr. Alnehlaoui likes playing music, font painting, bud building, and photography. He speaks Arabic and English.</p>",
+          "subtitle": "Consultant Surgical Oncology & General Surgery",
+          "displaySubtitle": "Consultant Surgical Oncology & General Surgery",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Fariborz Bagheri",
+          "displayName": "Dr. Fariborz Bagheri",
+          "id": "132",
+          "gender": "Male",
+          "displayGender": "Male",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Urology",
+          "displaySpecialization": "Urology",
+          "facility": [
+            "Medcare Hospital Al Safa",
+            "Medcare Royal Speciality Hospital"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa",
+            "Medcare Royal Speciality Hospital"
+          ],
+          "facilityDetails": [
+            {
+              "id": "29",
+              "name": "Medcare Royal Speciality Hospital",
+              "displayName": "Medcare Royal Speciality Hospital",
+              "area": "Al Qusais  - Dubai",
+              "distanceInKm": 9.9,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2027-01-08T12:15:00Z",
+                "startTime": "2027-01-08T12:00:00Z",
+                "slotId": "19766149"
+              },
+              "facilityRegistrationNumber": "RM",
+              "facilityHisId": "RM",
+              "doctorHisId": "fariborz.bagheri",
+              "address": "18th St - Al Qusais - Al Qusais 2 - Dubai",
+              "displayAddress": "18th St - Al Qusais - Al Qusais 2 - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.2667112,
+              "longitude": 55.3893388,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MRSH_Night_edit_copy_chpov6J.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MRSH_Night_edit_copy_lczvhhQ.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MRSH_Night_edit_copy_b1zNUfA_SfXtv3Z.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MRSH_Night_edit_copy_b1zNUfA_WOYug9F.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            },
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2027-01-11T14:40:00Z",
+                "startTime": "2027-01-11T14:20:00Z",
+                "slotId": "19652265"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "fariborz.bagheri",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "Urdu",
+            "Arabic",
+            "English",
+            "Hungarian",
+            "Persian"
+          ],
+          "displayLanguages": [
+            "Urdu",
+            "Arabic",
+            "English",
+            "Hungarian",
+            "Persian"
+          ],
+          "uriPath": "urology",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/csm_Adobe_Express_20230729_2108410_1_1_-removebg-preview_73eeb91b99_4myvPsK.png",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/csm_Adobe_Express_20230729_2108410_1_1_-removebg-preview_73eeb91b99_v9SKhpU.png",
+          "newDoctor": false,
+          "specializations": [
+            "Urology",
+            "Consultant Urology"
+          ],
+          "displaySpecializations": [
+            "Urology",
+            "Consultant Urology"
+          ],
+          "services": [
+            "<p>Stones | Urinary Cancer | Kidney Cancer | Laparoscopic Procedures | Prostate | Urinary IncontinencetFemale Pelvic Bulging</p>"
+          ],
+          "displayServices": [
+            "<p>Stones | Urinary Cancer | Kidney Cancer | Laparoscopic Procedures | Prostate | Urinary IncontinencetFemale Pelvic Bulging</p>"
+          ],
+          "qualifications": [
+            "<ul>",
+            "<li>Division of Urology",
+            "University of Texas Medical Branch",
+            "Galveston",
+            "Texas",
+            "USA</li>",
+            "<li>Division of Urology",
+            "Allgem. &Ouml;ffentliches Krankenhaus der Elisabethinen",
+            "Linz",
+            "Austria</li>",
+            "<li>Department of Urology",
+            "General Hospital of Vienna",
+            "University of Vienna",
+            "Austria</li>",
+            "<li>Division of Urology",
+            "Saint- Augustin Clinic",
+            "Bordeaux",
+            "France</li>",
+            "<li>Department of Urology",
+            "University of Leipzig",
+            "Germany</li>",
+            "<li>Advanced Course on Laparoscopy: Madrid",
+            "Spain</li>",
+            "<li>Challenges in Laparoscopy: Rome",
+            "Italy</li>",
+            "<li>Upper Tract Malignancies: Cape Town",
+            "South Africa</li>",
+            "<li>Advanced Course on Laparoscopic Nephrectomy: Berlin",
+            "Germany</li>",
+            "<li>Management of small renal tumors: Milan",
+            "Italy</li>",
+            "<li>Minimally-invasive Oncologic Surgery of the Kidney and Adrenal Gland: Orlando",
+            "Florida",
+            "USA</li>",
+            "<li>Challenges in Laparoscopy &amp; Robotics: Paris",
+            "France</li>",
+            "<li>Laparo-Endoscopic Single-Site Surgery (LESS): University of Leipzig",
+            "Germany</li>",
+            "<li>Evaluation and management of female pelvic floor disorders: Barcelona",
+            "Spain</li>",
+            "<li>Vaginal surgery for urologists: Barcelona",
+            "Spain</li>",
+            "<li>Advanced course on laparoscopic nephrectomy",
+            "Barcelona",
+            "Spain</li>",
+            "<li>Single Incision Laparoscopic Surgery (SILS): Elancourt",
+            "France</li>",
+            "<li>The Infertile Couple: Vienna",
+            "Austria</li>",
+            "<li>Surgical Management of Urinary Tract Stones: London",
+            "UK</li>",
+            "<li>Non-surgical Stone Treatment: London",
+            "UKFlexible Ureterorenoscopy: Paris",
+            "France</li>",
+            "<li>Stone Management in Endourology: Amsterdam",
+            "Netherlands</li>",
+            "<li>Management of Male Sexual Dysfunction: Milan",
+            "Italy</li>",
+            "</ul>"
+          ],
+          "displayQualifications": [
+            "<ul>",
+            "<li>Division of Urology",
+            "University of Texas Medical Branch",
+            "Galveston",
+            "Texas",
+            "USA</li>",
+            "<li>Division of Urology",
+            "Allgem. &Ouml;ffentliches Krankenhaus der Elisabethinen",
+            "Linz",
+            "Austria</li>",
+            "<li>Department of Urology",
+            "General Hospital of Vienna",
+            "University of Vienna",
+            "Austria</li>",
+            "<li>Division of Urology",
+            "Saint- Augustin Clinic",
+            "Bordeaux",
+            "France</li>",
+            "<li>Department of Urology",
+            "University of Leipzig",
+            "Germany</li>",
+            "<li>Advanced Course on Laparoscopy: Madrid",
+            "Spain</li>",
+            "<li>Challenges in Laparoscopy: Rome",
+            "Italy</li>",
+            "<li>Upper Tract Malignancies: Cape Town",
+            "South Africa</li>",
+            "<li>Advanced Course on Laparoscopic Nephrectomy: Berlin",
+            "Germany</li>",
+            "<li>Management of small renal tumors: Milan",
+            "Italy</li>",
+            "<li>Minimally-invasive Oncologic Surgery of the Kidney and Adrenal Gland: Orlando",
+            "Florida",
+            "USA</li>",
+            "<li>Challenges in Laparoscopy &amp; Robotics: Paris",
+            "France</li>",
+            "<li>Laparo-Endoscopic Single-Site Surgery (LESS): University of Leipzig",
+            "Germany</li>",
+            "<li>Evaluation and management of female pelvic floor disorders: Barcelona",
+            "Spain</li>",
+            "<li>Vaginal surgery for urologists: Barcelona",
+            "Spain</li>",
+            "<li>Advanced course on laparoscopic nephrectomy",
+            "Barcelona",
+            "Spain</li>",
+            "<li>Single Incision Laparoscopic Surgery (SILS): Elancourt",
+            "France</li>",
+            "<li>The Infertile Couple: Vienna",
+            "Austria</li>",
+            "<li>Surgical Management of Urinary Tract Stones: London",
+            "UK</li>",
+            "<li>Non-surgical Stone Treatment: London",
+            "UKFlexible Ureterorenoscopy: Paris",
+            "France</li>",
+            "<li>Stone Management in Endourology: Amsterdam",
+            "Netherlands</li>",
+            "<li>Management of Male Sexual Dysfunction: Milan",
+            "Italy</li>",
+            "</ul>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Prof. Dr. Fariborz Bagheri is a urology specialist with a PhD in his specialisation. He has completed a vast number of specialised courses from colleges in the USA, Hungary, Austria, France, Germany, Spain, Italy, South Africa, UK, Netherlands, and Sweden. In 2017, Prof. Dr. Bagheri held a Guinness World Record for removing the largest kidney. Prof. Dr. Fariborz Bagheri is a member of the European Association of Urology (EAU), American Urological Association (AUA), General Medical Council of UK (GMC), Soci&eacute;t&eacute; Internationale d&#39;Urologie (SIU), Hungarian Association of Urology, Emirates Urological Society (EUS).</p>\r\n\r\n<p>Prof. Dr. Bagheri has won a number of awards for his contribution to the medical field. These include the Humanity Award of 2007 in P&eacute;cs, HUNGARY, best urology scientific poster award in Hungarian Urology Congress in 2009, best urology video presentation award in Hungarian Urology Congress in 2010. He was recognized as a distinguished doctor by the Dubai Health Authority in 2015.</p>\r\n\r\n<p>Prof. Dr. Bagheri&rsquo;s has advanced skills in laparoscopic procedures. He is an expert at performing upper and lower urinary tract endoscopic procedures. He has extensive experience in performing open urological surgeries. He has a specialised expertise in men&rsquo;s health, and also treats female urinary incontinence, repair of pelvic organ prolapses and uro-gynaecological fistulas. He treats a large number of conditions related to genito-urinary tract infections, urinary tract stones, genitourinary tract trauma and injury or tumours, and congenital diseases. He treats male voiding dysfunctions and prostate diseases, female urinary incontinence, pelvic organ prolapse in females, male infertility, men&rsquo;s health and erectile dysfunction.</p>\r\n\r\n<p>In spite of his hectic schedule, Prof. Dr. Bagheri makes time for swimming, video editing, and reading. He speaks Arabic, English, Hungarian, Persian, and Urdu.</p>",
+          "subtitle": "Consultant Urology",
+          "displaySubtitle": "Consultant Urology",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Foroozan Khezri",
+          "displayName": "Dr. Foroozan Khezri",
+          "id": "133",
+          "gender": "Female",
+          "displayGender": "Female",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Urology",
+          "displaySpecialization": "Urology",
+          "facility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "facilityDetails": [
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-17T06:00:00Z",
+                "startTime": "2026-12-17T05:45:00Z",
+                "slotId": "20849661"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "foroozan",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "Persian",
+            "Arabic",
+            "English"
+          ],
+          "displayLanguages": [
+            "Persian",
+            "Arabic",
+            "English"
+          ],
+          "uriPath": "urology",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_vnsC7tO._Foroozan_Khezri_copy.jpg",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_g4kWKFS._Foroozan_Khezri_copy.jpg",
+          "newDoctor": false,
+          "specializations": [
+            "Urology",
+            "Consultant Adult & Paediatric Urology"
+          ],
+          "displaySpecializations": [
+            "Urology",
+            "Consultant Adult & Paediatric Urology"
+          ],
+          "services": [
+            "<p>Urinary Tract Diseases | Urinary Incontinence | Scrotal Diseases Congenital Hydronephrosis | Urinary Tract Infection | Urinary Stones | Sexual Dysfunction &amp; Infertility | Prostate Diseases | Prenatal &amp; Postnatal Hydronephrosis | Congenital Hydronephrosis | Posterior Urethral Valve | Hydrocele | Hernia | Repeating UTI | Hematuria | Stone | Enuresis | Undescended Testes | Ureteropelvic Junction | Obstruction | Circumcision | Hypospadias Repair</p>"
+          ],
+          "displayServices": [
+            "<p>Urinary Tract Diseases | Urinary Incontinence | Scrotal Diseases Congenital Hydronephrosis | Urinary Tract Infection | Urinary Stones | Sexual Dysfunction &amp; Infertility | Prostate Diseases | Prenatal &amp; Postnatal Hydronephrosis | Congenital Hydronephrosis | Posterior Urethral Valve | Hydrocele | Hernia | Repeating UTI | Hematuria | Stone | Enuresis | Undescended Testes | Ureteropelvic Junction | Obstruction | Circumcision | Hypospadias Repair</p>"
+          ],
+          "qualifications": [
+            "<p>Subspecialist (Fellowship) Paediatric Urology.</p>"
+          ],
+          "displayQualifications": [
+            "<p>Subspecialist (Fellowship) Paediatric Urology.</p>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Dr. Foroozan KhezriDr. Foroozan Khezri is a Consultant in adult and paediatric urology. After graduating as a doctor from Belgrade University in Yugoslavia, Dr. Khezri went on to receive a PhD from Sheraz University of Medical Sciences in Iran, and pursued a Urodynamics Course at the Cleveland Clinic, USA. Her rich clinical and teaching experience make her a leading expert in her specialisation. She has been a faculty member at Azad Medical University, and worked as a Head of Urology Division at Zeinabiel University Hospital and Aliasghar Paediatric Surgery Centre. Dr. Khezri attended a training on the subject of Urodynamic ; Female Urology Diagnosis from Cleveland Clinic, USA. Dr. Khezri is an active member of a number of world-wide urology professional associations. These include the American Urology Association (AUA), the European Urology Association (EAU), Society International of Urology (SIU), Emirates Medical Associations (EMA), Iranian Urology Association, Iranian Endo-urology and Laparoscopy Association and Emirates Urology Association.She is an eminent specialist for the treatment of a variety of adult and paediatric conditions related to the urinary tract, urinary stones, male and female sexual functions, scrotal disease and prostate gland disorders. She is particularly well qualified in the diagnosis, treatment or surgery for congenital anomalies of urinary tract, from new-born to later. These may include hydronephrosis, reflux of urine, uretero-pelvic stenosis and scars, hypospadias, posterior urethral valve and so on. She provides treatments for urinary tract stones treatments by medical, minimal invasive, laser or shockwave therapy. She provides treatment for urinary incontinency problems in adults and paediatrics, and non-invasive treatment of stress and urge incontinency.Dr. Khezri is well experienced in the treatment of female, paediatric and male urine control, leakage problems and voiding dysfunctions. She conducts the diagnosis and treatment of bloody urine, chronic pelvic pain, and painful and frequent urination. She treats urinary tract tumours and cysts. She takes care of the diagnosis, treatment and prevention of recurrent urinary tract infection, as well as treatment of urinary tract problems during pregnancy.Dr. Khezri also works in the area of male and female sexual dysfunction or fertility problems. She provides diagnosis and treatment of scrotal disease and pain, torsion, varicocele, hydrocele, cysts and infections. She has particular experience in conducting urodynamic study and reports. She is also an expert at diagnosis and treatment of prostate infection and enlargement, and diagnosis and treatment of night bed wetting.Dr. enjoys reading and travelling, and can speak Arabic, English, Khodmouni, Persian and Serbian.</p>",
+          "subtitle": "Consultant Adult & Paediatric Urology",
+          "displaySubtitle": "Consultant Adult & Paediatric Urology",
+          "favorite": false
+        },
+        {
+          "name": "Dr. George Jacob",
+          "displayName": "Dr. George Jacob",
+          "id": "72",
+          "gender": "Male",
+          "displayGender": "Male",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Dental",
+          "displaySpecialization": "Dental",
+          "facility": [
+            "Medcare Hospital Al Safa",
+            "Discovery Garden, Medcare Medical Centre",
+            "Al Barsha, Medcare Medical Centre"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa",
+            "Discovery Garden, Medcare Medical Centre",
+            "Al Barsha, Medcare Medical Centre"
+          ],
+          "facilityDetails": [
+            {
+              "id": "19",
+              "name": "Al Barsha, Medcare Medical Centre",
+              "displayName": "Al Barsha, Medcare Medical Centre",
+              "area": "Al Barsha",
+              "clinicType": "Multi-Specialty clinic",
+              "distanceInKm": 19.1,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-17T09:50:00Z",
+                "startTime": "2026-12-17T09:30:00Z",
+                "slotId": "19789655"
+              },
+              "facilityRegistrationNumber": "BR",
+              "facilityHisId": "BR",
+              "doctorHisId": "george.jacob1",
+              "address": "1st street, Trio Building, Near Grandiose Stores - Dubai",
+              "displayAddress": "1st street, Trio Building, Near Grandiose Stores - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.110955877998332,
+              "longitude": 55.19569581296747,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Barsha_-_Outdoor_Resized_Rke7xkl.jpeg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Barsha_-_Outdoor_Resized.jpeg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Barsha_-_Outdoor_Resized_Rke7xkl.jpeg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Barsha_-_Outdoor_Resized.jpeg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "clinic"
+            },
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-21T06:00:00Z",
+                "startTime": "2026-12-20T06:00:00Z",
+                "slotId": "20883970"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "george.jacob1",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            },
+            {
+              "id": "16",
+              "name": "Discovery Garden, Medcare Medical Centre",
+              "displayName": "Discovery Garden, Medcare Medical Centre",
+              "area": "Discovery Gardens, Dubai",
+              "clinicType": "Multi-Specialty Clinic",
+              "distanceInKm": 28.9,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-22T17:00:00Z",
+                "startTime": "2026-12-22T16:40:00Z",
+                "slotId": "19026579"
+              },
+              "facilityRegistrationNumber": "DG",
+              "facilityHisId": "DG",
+              "doctorHisId": "george.jacob1",
+              "address": "Discovery Pavillion Building - Road No.7 - beside Geant Supermarket - Jebel Ali Village - Discovery Gardens - Dubai",
+              "displayAddress": "Discovery Pavillion Building - Road No.7 - beside Geant Supermarket - Jebel Ali Village - Discovery Gardens - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.0350206,
+              "longitude": 55.1472945,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Discovery_Gardens_-_Outdoor_Resized_qhBGuU6.jpeg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Discovery_Gardens_-_Outdoor_Resized.jpeg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Discovery_Gardens_-_Outdoor_Resized_qhBGuU6.jpeg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/Discovery_Gardens_-_Outdoor_Resized.jpeg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "clinic"
+            }
+          ],
+          "languages": [
+            "English"
+          ],
+          "displayLanguages": [
+            "English"
+          ],
+          "uriPath": "dental",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_llNBav4._George_Jacob.png",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_36szwKd._George_Jacob.png",
+          "newDoctor": false,
+          "specializations": [
+            "Periodontics",
+            "Specialist Periodontics"
+          ],
+          "displaySpecializations": [
+            "Periodontics",
+            "Specialist Periodontics"
+          ],
+          "services": [
+            "<p>Gum Diseases | Tooth Filling | Root Canal | Hollywood Smile | Crowns &amp; Bridges | Tooth Pain | Dental Caries</p>"
+          ],
+          "displayServices": [
+            "<p>Gum Diseases | Tooth Filling | Root Canal | Hollywood Smile | Crowns &amp; Bridges | Tooth Pain | Dental Caries</p>"
+          ],
+          "qualifications": [
+            "<ul>",
+            "<li>BDS",
+            "Mangalore University",
+            "India</li>",
+            "<li>MDS",
+            "Kerala University",
+            "India -1998</li>",
+            "</ul>"
+          ],
+          "displayQualifications": [
+            "<ul>",
+            "<li>BDS",
+            "Mangalore University",
+            "India</li>",
+            "<li>MDS",
+            "Kerala University",
+            "India -1998</li>",
+            "</ul>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Dr. George Jacob is a specialist in periodontics at the Dentistry&nbsp;Department in Medcare. He did his Bachelors from Mangalore University in India and a Masters in Dental Surgery from Kerala University in India. He has taught at the College of Dental Surgery in Manipal, India and worked at Emirates Diagnostic Clinic and Mediclinic in Al Sufouh in the UAE.</p>\r\n\r\n<p>Dr. Jacob is associated with a number of professional associations. These include the Indian Dental Association, the Indian Society of Periodontology, and the Emirates Medical Association. He is a Fellow of Academy of General Education, Manipal and the International Congress of Oral Implantology (ICOI).</p>\r\n\r\n<p>Dr. Jacob provides specialised periodontic treatments. These include all types of flap surgeries, bone grafts, gingival grafts (free gingival grafts, subepithelial connective tissue grafts), gingival surgeries, dental prophylaxis, subgingival scaling and curettage with root planning. He is an expert at endodontics, that is, all types of root canal treatment&nbsp;(anterior and posterior) using rotary instruments and electronic apex locator, post and core treatment. He performs oral surgery, simple extractions of anterior and posterior teeth. He is adept at handling young patients and provides paedodontic treatments. Dr. Jacob provides treatments involving glass ionomer and composite fillings, pulpotomy, pulpectomy, fluoride application, and extractions. He treats patients who need prosthodontics by providing crown and bridges, veneers, complete dentures, removable partial denture (caste metal and acrylic). Dr. Jacob also provides cosmetic dentistry treatments such as tooth bleaching (office and home), composite veneering and diastema closure, ceramic veneers and crowns, and zirconia crowns.</p>\r\n\r\n<p>Dr. Jacob enjoys fishing and badminton when he finds time to spare from work.</p>",
+          "subtitle": "Specialist Periodontics",
+          "displaySubtitle": "Specialist Periodontics",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Ghada Ehsan Ashour",
+          "displayName": "Dr. Ghada Ehsan Ashour",
+          "id": "77",
+          "gender": "Female",
+          "displayGender": "Female",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Dermatology",
+          "displaySpecialization": "Dermatology",
+          "facility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "facilityDetails": [
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-23T06:30:00Z",
+                "startTime": "2026-12-23T06:15:00Z",
+                "slotId": "19080490"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "ghada.ashour",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "Arabic",
+            "English"
+          ],
+          "displayLanguages": [
+            "Arabic",
+            "English"
+          ],
+          "uriPath": "dermatology",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_NOuEhoe._GHADA_copy.jpg",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_rzLcVRg._GHADA_copy.jpg",
+          "newDoctor": false,
+          "specializations": [
+            "Dermatologist",
+            "Specialist Dermatology"
+          ],
+          "displaySpecializations": [
+            "Dermatologist",
+            "Specialist Dermatology"
+          ],
+          "services": [
+            "<p>Acne | Psoriasis | Eczema | Skin cancer | Botox &amp; Fillers | Mesotherapy | PRP</p>"
+          ],
+          "displayServices": [
+            "<p>Acne | Psoriasis | Eczema | Skin cancer | Botox &amp; Fillers | Mesotherapy | PRP</p>"
+          ],
+          "qualifications": [
+            "<p>Diploma of American Academy Aesthetic Medicine. AAAM",
+            "USA Introduction To Dermoscopy",
+            "Cardiff University",
+            "UK Diploma in Dermatology",
+            "RCPSG",
+            "Glasgow",
+            "UK",
+            "2016Masters Degree in Dermatology and Venerology",
+            "Ain Shams University",
+            "Egypt MBBCh",
+            "Ain Shams University",
+            "Egypt</p>"
+          ],
+          "displayQualifications": [
+            "<p>Diploma of American Academy Aesthetic Medicine. AAAM",
+            "USA Introduction To Dermoscopy",
+            "Cardiff University",
+            "UK Diploma in Dermatology",
+            "RCPSG",
+            "Glasgow",
+            "UK",
+            "2016Masters Degree in Dermatology and Venerology",
+            "Ain Shams University",
+            "Egypt MBBCh",
+            "Ain Shams University",
+            "Egypt</p>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Adermatology and cosmetology specialist, Dr. Ghada Ehsan Ashour completed her Masters Degree in Dermatology and Venerology from the Ain Shams University in Egypt. She went on to acquire diplomas from the American Academy of Aesthetic Medicine (AAAM), and the Royal College of Physicians and Surgeons of Glasgow, UK. She has worked as a dermatology specialist in a number of hospitals in the UK, including the Princess Royal University Hospital, Queen Elizabeth Hospital, Croydon University Hospital, and Concordia Healthcare. She has worked in the UAE at Mediclinic. Dr. Ashour is a member of the British Association of Dermatologists, the American Academy of Aesthetic Medicine, the Royal College of Physicians and Surgeons of Glasgow, and the General Medical Council, UK.Dr. Ashour conducts the diagnosis and treatment of all skin diseases including skin cancers, and provides biologicaltreatment for psoriasis. She performs minor surgical procedures such as cryotherapy,wart removal, cysts, skin tags and mole excisions, and mole checks using dermoscopy. She also provides a variety ofaesthetic and cosmetology treatments, includingdermal fillers for soft tissue augmentation,Botox&reg; injection forfine wrinkles and excessive sweating,PRP,mesotherapy,microneedling andchemical peeling forskin rejuvenation, andhair loss treatment.Dr. Ghada Ehsan Ashour speaks Arabic and English, loves cats, and enjoys travelling, reading, and swimming.</p>",
+          "subtitle": "Specialist Dermatology",
+          "displaySubtitle": "Specialist Dermatology",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Ghaida Kaddaha",
+          "displayName": "Dr. Ghaida Kaddaha",
+          "id": "10",
+          "gender": "Female",
+          "displayGender": "Female",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "Endocrinology",
+          "displaySpecialization": "Endocrinology",
+          "facility": [
+            "Medcare Women And Children Hospital",
+            "Medcare Hospital Al Safa"
+          ],
+          "displayFacility": [
+            "Medcare Women And Children Hospital",
+            "Medcare Hospital Al Safa"
+          ],
+          "facilityDetails": [
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-17T07:00:00Z",
+                "startTime": "2026-12-17T06:40:00Z",
+                "slotId": "18890273"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "ghaida.kaddaha",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            },
+            {
+              "id": "6",
+              "name": "Medcare Women And Children Hospital",
+              "displayName": "Medcare Women And Children Hospital",
+              "area": "Al Safa, Dubai",
+              "clinicType": "Multi Speciality Hospital",
+              "distanceInKm": 12.6,
+              "facilityRegistrationNumber": "WC",
+              "facilityHisId": "WC",
+              "doctorHisId": "ghaida.kaddaha",
+              "address": "Beside Manara Services Centre Sheikh Zayed Road - Dubai",
+              "displayAddress": "Beside Manara Services Centre Sheikh Zayed Road - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.1611311,
+              "longitude": 55.230585,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MWCH_Signage_En_copy_2_yfYF5bV.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MWCH_Signage_En_copy_2_pAS8wwi.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MWCH_Signage_En_copy_2_yfYF5bV.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MWCH_Signage_En_copy_2_pAS8wwi.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "French",
+            "Urdu",
+            "Arabic",
+            "English"
+          ],
+          "displayLanguages": [
+            "French",
+            "Urdu",
+            "Arabic",
+            "English"
+          ],
+          "uriPath": "endocrinology",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_uELD6M5._Ghaida_Kaddaha_Profile_252x252.png",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_XBmUPee._Ghaida_Kaddaha_Profile_252x252.png",
+          "newDoctor": false,
+          "specializations": [
+            "Endocrinology",
+            "Consultant Endocrinology"
+          ],
+          "displaySpecializations": [
+            "Endocrinology",
+            "Consultant Endocrinology"
+          ],
+          "services": [
+            "<p>Diabetes | Hypertension | Dyslipidemia | Thyroid &amp; Parathyroid Diseases | Calcium &amp; Bone Metabolism Disorders | Osteoporosis | Adrenal Gland Disorders | Hypogonadism | Endocrine-related Menstrual Disorders | Pituitary Disorders</p>"
+          ],
+          "displayServices": [
+            "<p>Diabetes | Hypertension | Dyslipidemia | Thyroid &amp; Parathyroid Diseases | Calcium &amp; Bone Metabolism Disorders | Osteoporosis | Adrenal Gland Disorders | Hypogonadism | Endocrine-related Menstrual Disorders | Pituitary Disorders</p>"
+          ],
+          "qualifications": [
+            "<ul>",
+            "<li>MBBS</li>",
+            "<li>MRCP",
+            "UKFRCP",
+            "London</li>",
+            "<li>Fellowship from the Radcliff Infirmary &amp; the John Radcliff Hospital",
+            "Oxford",
+            "UK</li>",
+            "</ul>"
+          ],
+          "displayQualifications": [
+            "<ul>",
+            "<li>MBBS</li>",
+            "<li>MRCP",
+            "UKFRCP",
+            "London</li>",
+            "<li>Fellowship from the Radcliff Infirmary &amp; the John Radcliff Hospital",
+            "Oxford",
+            "UK</li>",
+            "</ul>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Dr. Ghaida Kaddaha is a Consultan;Endocrinologist and Diabetologist in the Department of Endocrinology at the Medcare Women ; Children Hospital.She completed her MBBS, MRCP (UK), and FRCP (London) and has to her credit a fellowship from the Radcliff Infirmary and the John Radcliff Hospital situated at Oxford in the UK. She is a Member of the Royal College of Physicians (UK) and a Fellow of the Royal College of Physicians (London).Dr. Kaddaha has worked in various prestigious hospitals across the UAE in the capacity of Consultant Endocrinologist ; Diabetologist. She was a Consultant Endocrinologist and Diabetologist at the Rashid Hospital and another well-known hospital in Dubai. Her expertise spans conditions related to diabetes, hypertension, dyslipidemia, thyroid, and parathyroid diseases. She has successfully treated patients with osteoporosis and calcium and bone metabolism disorders. She is proficient and uses her vast years of experience in treating hypogonadism, adrenal gland disorders, endocrine-related menstrual disorders, and pituitary disorders.In her leisure hours, Dr. Kaddaha likes reading and swimming. She speaks Arabic, English, French, and Urdu.</p>",
+          "subtitle": "Consultant Endocrinology",
+          "displaySubtitle": "Consultant Endocrinology",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Ghassan Younes",
+          "displayName": "Dr. Ghassan Younes",
+          "id": "88",
+          "gender": "Male",
+          "displayGender": "Male",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "ENT",
+          "displaySpecialization": "ENT",
+          "facility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "facilityDetails": [
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2027-01-05T13:00:00Z",
+                "startTime": "2027-01-05T12:40:00Z",
+                "slotId": "19797502"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "ghassan",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "Arabic",
+            "English"
+          ],
+          "displayLanguages": [
+            "Arabic",
+            "English"
+          ],
+          "uriPath": "ent",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_EXUPzgc._Ghassan_Younes_copy.jpg",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_hQjNmbN._Ghassan_Younes_copy.jpg",
+          "newDoctor": false,
+          "specializations": [
+            "E.N.T",
+            "Specialist Otolaryngology"
+          ],
+          "displaySpecializations": [
+            "E.N.T",
+            "Specialist Otolaryngology"
+          ],
+          "services": [
+            "<p>Rhinoplasy | Revision Rhinoplasty | Ethnic Rhinoplasty | Septoplasty | Terbinoplasty | Augmentation Rhinoplasty | Tip Plasty</p>"
+          ],
+          "displayServices": [
+            "<p>Rhinoplasy | Revision Rhinoplasty | Ethnic Rhinoplasty | Septoplasty | Terbinoplasty | Augmentation Rhinoplasty | Tip Plasty</p>"
+          ],
+          "qualifications": [
+            "<p>MD",
+            "Masters Degree of E.N.T/Head &amp; Neck Surgery Aleppo University Hospital</p>"
+          ],
+          "displayQualifications": [
+            "<p>MD",
+            "Masters Degree of E.N.T/Head &amp; Neck Surgery Aleppo University Hospital</p>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Dr. Ghassan Younes is an ENT surgeon with a particular expertise in conducting rhinoplasties. He has a Masters Degree in ENT and Head ; Neck Surgery from Aleppo University Hospital, Syria. Dr. Younes has rich experience as a surgeon and teacher. He has worked at the Aleppo University Hospital and Al Shahbaa Hospital Aleppo, Syria. He has taught at the Aleppo Faculty of Medicine, Syria.Dr. Younes is a member of the ENT Society of Syria and the European Academy of Plastic Surgery, (EAFPS) He performs all kinds of ENT surgeries, rhinology, rhinoplasty, septoplasty,sinuses, radiofrequency technique for turbinates hypertrophy.When Dr. Younes gets some moments of leisure, he enjoys swimming and travelling. He speaks Arabic and English.</p>",
+          "subtitle": "Specialist Otolaryngology",
+          "displaySubtitle": "Specialist Otolaryngology",
+          "favorite": false
+        },
+        {
+          "name": "Dr. Ghodratollah Nowrasteh",
+          "displayName": "Dr. Ghodratollah Nowrasteh",
+          "id": "96",
+          "gender": "Male",
+          "displayGender": "Male",
+          "consultation": [
+            "offline"
+          ],
+          "specialization": "General Surgery",
+          "displaySpecialization": "General Surgery",
+          "facility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "displayFacility": [
+            "Medcare Hospital Al Safa"
+          ],
+          "facilityDetails": [
+            {
+              "id": "7",
+              "name": "Medcare Hospital Al Safa",
+              "displayName": "Medcare Hospital Al Safa",
+              "area": "",
+              "clinicType": "Multi-Specialty Hospital",
+              "distanceInKm": 9.8,
+              "offlineSlot": {
+                "appointmentMode": [
+                  "offline"
+                ],
+                "endTime": "2026-12-17T05:15:00Z",
+                "startTime": "2026-12-17T05:00:00Z",
+                "slotId": "18889227"
+              },
+              "facilityRegistrationNumber": "MC",
+              "facilityHisId": "MC",
+              "doctorHisId": "ghodratollah.n",
+              "address": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "displayAddress": "Near Al Safa Park - Al Hadiqa Rd - Dubai",
+              "servicesOffered": [],
+              "specialties": [],
+              "latitude": 25.183315840088778,
+              "longitude": 55.242657924175255,
+              "thumbnailMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageMobileUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "thumbnailWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_szp5RrS.jpg",
+              "imageWebUrl": "https://bookingservicemc.blob.core.windows.net/media/facility/MCH_1_LSHQ_copy_2_OlbZmdL.jpg",
+              "contact": "8006332273",
+              "specialityDetails": [],
+              "areaCode": "+971",
+              "province": "Dubai",
+              "facilityType": "hospital"
+            }
+          ],
+          "languages": [
+            "Urdu",
+            "Arabic",
+            "English",
+            "Hungarian",
+            "Persian"
+          ],
+          "displayLanguages": [
+            "Urdu",
+            "Arabic",
+            "English",
+            "Hungarian",
+            "Persian"
+          ],
+          "uriPath": "general-surgery",
+          "profileImageWeb": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_XOmZwUQ._Ghodratollah_Nowrasteh_copy.jpg",
+          "profileImageMobile": "https://bookingservicemc.blob.core.windows.net/media/doctor/Dr_vd80sjZ._Ghodratollah_Nowrasteh_copy.jpg",
+          "newDoctor": false,
+          "specializations": [
+            "General Surgery",
+            "Consultant General Surgery"
+          ],
+          "displaySpecializations": [
+            "General Surgery",
+            "Consultant General Surgery"
+          ],
+          "services": [
+            "<p>Gallbladder | Appendix | Hernia | Thyroid | Breast Cancer | Haemorrhoids | Surgical Oncology | Fistula | Pilonidal Sinus | Proctology &amp; Colorectal | Soft Tissue Tumours | Key-hole surgeries | Minimal invasive surgeries</p>"
+          ],
+          "displayServices": [
+            "<p>Gallbladder | Appendix | Hernia | Thyroid | Breast Cancer | Haemorrhoids | Surgical Oncology | Fistula | Pilonidal Sinus | Proctology &amp; Colorectal | Soft Tissue Tumours | Key-hole surgeries | Minimal invasive surgeries</p>"
+          ],
+          "qualifications": [
+            "<p>Surgeon of Excellence in Minimally Invasive Surgery &ndash; SRCQualification in Surgical Oncology - European Board of Surgical OncologyQualification in Breast Surgery",
+            "European Board of Surgery",
+            "BelgiumFellow of American College of SurgeonsDoctor of Medicine",
+            "Medical University of P&eacute;cs",
+            "HungaryGeneral Surgery",
+            "Medical University of P&eacute;cs",
+            "HungaryLecturer &amp; Researcher",
+            "Department of Public Health &amp; Preventive Medicine",
+            "University of P&eacute;cs",
+            "HungarySurgical Oncology fellowship",
+            "Tawam Hospital",
+            "Al Ain",
+            "UAEClinical Assistant Professor",
+            "FMHS",
+            "UAE University",
+            "Al Ain",
+            "UAEBreast Fellowship",
+            "Tawam Hospital",
+            "Al Ain",
+            "UAEECFMG certificate",
+            "USAMember of Hungarian Surgical SocietyMember of Hungarian Scientific Society for Public HealthMember of Hungarian Society of EpidemiologyGeneral Medical Council certified Consultant",
+            "United Kingdom</p>"
+          ],
+          "displayQualifications": [
+            "<p>Surgeon of Excellence in Minimally Invasive Surgery &ndash; SRCQualification in Surgical Oncology - European Board of Surgical OncologyQualification in Breast Surgery",
+            "European Board of Surgery",
+            "BelgiumFellow of American College of SurgeonsDoctor of Medicine",
+            "Medical University of P&eacute;cs",
+            "HungaryGeneral Surgery",
+            "Medical University of P&eacute;cs",
+            "HungaryLecturer &amp; Researcher",
+            "Department of Public Health &amp; Preventive Medicine",
+            "University of P&eacute;cs",
+            "HungarySurgical Oncology fellowship",
+            "Tawam Hospital",
+            "Al Ain",
+            "UAEClinical Assistant Professor",
+            "FMHS",
+            "UAE University",
+            "Al Ain",
+            "UAEBreast Fellowship",
+            "Tawam Hospital",
+            "Al Ain",
+            "UAEECFMG certificate",
+            "USAMember of Hungarian Surgical SocietyMember of Hungarian Scientific Society for Public HealthMember of Hungarian Society of EpidemiologyGeneral Medical Council certified Consultant",
+            "United Kingdom</p>"
+          ],
+          "facilityAddresses": [],
+          "displayFacilityAddresses": [],
+          "introductionText": "<p>Dr. Ghodratollah Nowrasteh is a surgical oncologist with a doctorate in Medicine from the Medical University of P&eacute;cs in Hungary. He has a Qualification in Breast Surgery from the European Board of Surgery in Belgium and a Qualification in Surgical Oncology from the European Board of Surgical Oncology. Dr. Nowrasteh worked as a post-doctoral fellow at the Department of Public Health and Preventive Medicine in the Medical School at the University of Pecs. He has also held the position of general surgeon at the Department of Surgery in the City Hospital of Koml&oacute; in Hungary. He has taught at the Faculty of Medicine and Health Sciences (FMHS) at UAE University in Al Ain. Dr. Nowrasteh has worked as a consultant general surgeon at the Department of Surgery, Surgical Oncology at Tawam Hospital (affiliated with Johns Hopkins Medicine) in the UAE.Dr. Ghodratollah Nowrasteh is a member of a number of specialised medical associations, including the Hungarian Surgical Society, the Hungarian Scientific Society for Public Health, the Hungarian Society of Epidemiology, the European Association for Endoscopic Surgery (EAES) and the American College of Surgeons. Dr. Nowrasteh is a highly experienced expert at the many kinds of cases handled by the General Surgery department, including surgery for breast cancer, thyroid cancer, colorectal cancer, and soft tissue tumours. He performs minimally invasive laparoscopic surgeries. He also uses laparoscopic techniques to performhernia, gallbladder, appendix and gastro intestinal surgeries in addition to performing colorectal and proctology (fistula, haemorrhoids,pilonidal sinus, etc...) related surgeries.In addition to his contribution as a surgeon, Dr. Ghodratollah Nowrasteh takes an avid interest in art and culture, especially in music, poetry, painting, movies, and attending cultural events. He speaks Achom, Arabic, English, Hungarian, Persian, and Urdu.</p>",
+          "subtitle": "Consultant General Surgery",
+          "displaySubtitle": "Consultant General Surgery",
+          "favorite": false
+        }
+      ],
+      "resultSize": 12,
+      "totalItems": 652
+    },
+    "facetList": [
+      {
+        "name": "Sort by",
+        "key": "sort",
+        "facetBuckets": [
+          {
+            "key": "location-asc",
+            "displayName": "Distance (Nearest First)",
+            "selected": false
+          },
+          {
+            "key": "name-asc",
+            "displayName": "Name (A-Z)",
+            "selected": false
+          }
+        ],
+        "priority": 1,
+        "dataType": "single_select"
+      },
+      {
+        "name": "Practitioner Gender",
+        "key": "gender",
+        "facetBuckets": [
+          {
+            "key": "Male",
+            "displayName": "Male",
+            "count": 322,
+            "selected": false
+          },
+          {
+            "key": "Female",
+            "displayName": "Female",
+            "count": 298,
+            "selected": false
+          }
+        ],
+        "priority": 3,
+        "dataType": "multi_select"
+      },
+      {
+        "name": "Facility",
+        "placeholder": "Search by Facility",
+        "key": "facility",
+        "facetBuckets": [
+          {
+            "key": "Medcare Hospital Sharjah, King Faisal St",
+            "displayName": "Medcare Hospital Sharjah, King Faisal St",
+            "count": 150,
+            "selected": false
+          },
+          {
+            "key": "Medcare Royal Speciality Hospital",
+            "displayName": "Medcare Royal Speciality Hospital",
+            "count": 105,
+            "selected": false
+          },
+          {
+            "key": "Medcare Hospital Sharjah, Sheikh Saqr Al Qasimi St",
+            "displayName": "Medcare Hospital Sharjah, Sheikh Saqr Al Qasimi St",
+            "count": 77,
+            "selected": false
+          },
+          {
+            "key": "Medcare Hospital Al Safa",
+            "displayName": "Medcare Hospital Al Safa",
+            "count": 74,
+            "selected": false
+          },
+          {
+            "key": "Jumeirah, Medcare Medical Centre",
+            "displayName": "Jumeirah, Medcare Medical Centre",
+            "count": 68,
+            "selected": false
+          },
+          {
+            "key": "Medcare Women And Children Hospital",
+            "displayName": "Medcare Women And Children Hospital",
+            "count": 59,
+            "selected": false
+          },
+          {
+            "key": "City Center Mirdif, Medcare Medical Centre",
+            "displayName": "City Center Mirdif, Medcare Medical Centre",
+            "count": 48,
+            "selected": false
+          },
+          {
+            "key": "Discovery Garden, Medcare Medical Centre",
+            "displayName": "Discovery Garden, Medcare Medical Centre",
+            "count": 41,
+            "selected": false
+          },
+          {
+            "key": "Medcare Orthopaedics and Spine Hospital",
+            "displayName": "Medcare Orthopaedics and Spine Hospital",
+            "count": 31,
+            "selected": false
+          },
+          {
+            "key": "Motor City, Medcare Medical Centre",
+            "displayName": "Motor City, Medcare Medical Centre",
+            "count": 30,
+            "selected": false
+          },
+          {
+            "key": "JBR, Medcare Medical Centre",
+            "displayName": "JBR, Medcare Medical Centre",
+            "count": 28,
+            "selected": false
+          },
+          {
+            "key": "Al Taawun, Medcare Medical Centre",
+            "displayName": "Al Taawun, Medcare Medical Centre",
+            "count": 26,
+            "selected": false
+          },
+          {
+            "key": "Al Zahia Sharjah, Medcare Medical Centre",
+            "displayName": "Al Zahia Sharjah, Medcare Medical Centre",
+            "count": 24,
+            "selected": false
+          },
+          {
+            "key": "Khawaneej, Medcare Medical Centre",
+            "displayName": "Khawaneej, Medcare Medical Centre",
+            "count": 23,
+            "selected": false
+          },
+          {
+            "key": "Mirdif Mall, Medcare Medical Centre",
+            "displayName": "Mirdif Mall, Medcare Medical Centre",
+            "count": 23,
+            "selected": false
+          },
+          {
+            "key": "Al Barsha, Medcare Medical Centre",
+            "displayName": "Al Barsha, Medcare Medical Centre",
+            "count": 22,
+            "selected": false
+          },
+          {
+            "key": "Marina, Medcare Medical Centre",
+            "displayName": "Marina, Medcare Medical Centre",
+            "count": 22,
+            "selected": false
+          },
+          {
+            "key": "Arabian Ranches 3, Medcare Medical Centre",
+            "displayName": "Arabian Ranches 3, Medcare Medical Centre",
+            "count": 17,
+            "selected": false
+          },
+          {
+            "key": "Arjan, Medcare Medical Centre",
+            "displayName": "Arjan, Medcare Medical Centre",
+            "count": 17,
+            "selected": false
+          },
+          {
+            "key": "Damac Hills, Medcare Medical Centre",
+            "displayName": "Damac Hills, Medcare Medical Centre",
+            "count": 17,
+            "selected": false
+          },
+          {
+            "key": "Nad Al Sheba, Medcare Medical Centre",
+            "displayName": "Nad Al Sheba, Medcare Medical Centre",
+            "count": 17,
+            "selected": false
+          },
+          {
+            "key": "Al Furjan West, Medcare Medical Centre",
+            "displayName": "Al Furjan West, Medcare Medical Centre",
+            "count": 16,
+            "selected": false
+          },
+          {
+            "key": "Meadows, Medcare Medical Centre",
+            "displayName": "Meadows, Medcare Medical Centre",
+            "count": 16,
+            "selected": false
+          },
+          {
+            "key": "Tilal Al Ghaf, Medcare Medical Centre",
+            "displayName": "Tilal Al Ghaf, Medcare Medical Centre",
+            "count": 16,
+            "selected": false
+          },
+          {
+            "key": "Palm Jumeirah, Medcare Medical Centre",
+            "displayName": "Palm Jumeirah, Medcare Medical Centre",
+            "count": 15,
+            "selected": false
+          },
+          {
+            "key": "JVC, Medcare Medical Centre",
+            "displayName": "JVC, Medcare Medical Centre",
+            "count": 14,
+            "selected": false
+          },
+          {
+            "key": "Town Square, Medcare Medical Centre",
+            "displayName": "Town Square, Medcare Medical Centre",
+            "count": 13,
+            "selected": false
+          },
+          {
+            "key": "Medcare Eye Centre",
+            "displayName": "Medcare Eye Centre",
+            "count": 11,
+            "selected": false
+          },
+          {
+            "key": "Mirdif, Medcare Medical Centre",
+            "displayName": "Mirdif, Medcare Medical Centre",
+            "count": 10,
+            "selected": false
+          },
+          {
+            "key": "The Valley, Medcare Medical Centre",
+            "displayName": "The Valley, Medcare Medical Centre",
+            "count": 8,
+            "selected": false
+          },
+          {
+            "key": "Medcare Dr. Saeed Al Shaikh Gastro and Obesity Centre",
+            "displayName": "Medcare Dr. Saeed Al Shaikh Gastro and Obesity Centre",
+            "count": 5,
+            "selected": false
+          }
+        ],
+        "priority": 4,
+        "dataType": "multi_select"
+      },
+      {
+        "name": "Speciality",
+        "placeholder": "Search by Speciality",
+        "key": "specialization",
+        "facetBuckets": [
+          {
+            "key": "Obstetrics and Gynaecology",
+            "displayName": "Obstetrics and Gynaecology",
+            "count": 70,
+            "selected": false
+          },
+          {
+            "key": "Paediatrics",
+            "displayName": "Paediatrics",
+            "count": 62,
+            "selected": false
+          },
+          {
+            "key": "Orthopaedics",
+            "displayName": "Orthopaedics",
+            "count": 55,
+            "selected": false
+          },
+          {
+            "key": "Dermatology",
+            "displayName": "Dermatology",
+            "count": 51,
+            "selected": false
+          },
+          {
+            "key": "Internal Medicine",
+            "displayName": "Internal Medicine",
+            "count": 45,
+            "selected": false
+          },
+          {
+            "key": "Dental",
+            "displayName": "Dental",
+            "count": 44,
+            "selected": false
+          },
+          {
+            "key": "ENT",
+            "displayName": "ENT",
+            "count": 40,
+            "selected": false
+          },
+          {
+            "key": "General Surgery",
+            "displayName": "General Surgery",
+            "count": 29,
+            "selected": false
+          },
+          {
+            "key": "Physiotherapy",
+            "displayName": "Physiotherapy",
+            "count": 24,
+            "selected": false
+          },
+          {
+            "key": "Gastroenterology",
+            "displayName": "Gastroenterology",
+            "count": 21,
+            "selected": false
+          },
+          {
+            "key": "Ophthalmology",
+            "displayName": "Ophthalmology",
+            "count": 21,
+            "selected": false
+          },
+          {
+            "key": "Family Medicine",
+            "displayName": "Family Medicine",
+            "count": 19,
+            "selected": false
+          },
+          {
+            "key": "Urology",
+            "displayName": "Urology",
+            "count": 16,
+            "selected": false
+          },
+          {
+            "key": "Cardiology",
+            "displayName": "Cardiology",
+            "count": 15,
+            "selected": false
+          },
+          {
+            "key": "General Medicine",
+            "displayName": "General Medicine",
+            "count": 15,
+            "selected": false
+          },
+          {
+            "key": "Endocrinology",
+            "displayName": "Endocrinology",
+            "count": 13,
+            "selected": false
+          },
+          {
+            "key": "Neurology",
+            "displayName": "Neurology",
+            "count": 11,
+            "selected": false
+          },
+          {
+            "key": "Psychology",
+            "displayName": "Psychology",
+            "count": 10,
+            "selected": false
+          },
+          {
+            "key": "Psychiatry",
+            "displayName": "Psychiatry",
+            "count": 8,
+            "selected": false
+          },
+          {
+            "key": "Pulmonology",
+            "displayName": "Pulmonology",
+            "count": 8,
+            "selected": false
+          },
+          {
+            "key": "Dietitian",
+            "displayName": "Dietitian",
+            "count": 7,
+            "selected": false
+          },
+          {
+            "key": "Neurosurgery",
+            "displayName": "Neurosurgery",
+            "count": 7,
+            "selected": false
+          },
+          {
+            "key": "Oncology",
+            "displayName": "Oncology",
+            "count": 6,
+            "selected": false
+          },
+          {
+            "key": "Plastic Surgery",
+            "displayName": "Plastic Surgery",
+            "count": 5,
+            "selected": false
+          },
+          {
+            "key": "Rheumatology",
+            "displayName": "Rheumatology",
+            "count": 5,
+            "selected": false
+          },
+          {
+            "key": "Nephrology",
+            "displayName": "Nephrology",
+            "count": 4,
+            "selected": false
+          },
+          {
+            "key": "Oral and Maxillofacial Surgery",
+            "displayName": "Oral and Maxillofacial Surgery",
+            "count": 4,
+            "selected": false
+          },
+          {
+            "key": "Vascular Surgery",
+            "displayName": "Vascular Surgery",
+            "count": 4,
+            "selected": false
+          },
+          {
+            "key": "Interventional Cardiology",
+            "displayName": "Interventional Cardiology",
+            "count": 3,
+            "selected": false
+          },
+          {
+            "key": "Paediatric Cardiology",
+            "displayName": "Paediatric Cardiology",
+            "count": 3,
+            "selected": false
+          },
+          {
+            "key": "Paediatric Surgery",
+            "displayName": "Paediatric Surgery",
+            "count": 3,
+            "selected": false
+          },
+          {
+            "key": "Podiatry",
+            "displayName": "Podiatry",
+            "count": 3,
+            "selected": false
+          },
+          {
+            "key": "Paediatric Neurology",
+            "displayName": "Paediatric Neurology",
+            "count": 2,
+            "selected": false
+          },
+          {
+            "key": "Paediatric Orthopaedic",
+            "displayName": "Paediatric Orthopaedic",
+            "count": 2,
+            "selected": false
+          },
+          {
+            "key": "Pain Management",
+            "displayName": "Pain Management",
+            "count": 2,
+            "selected": false
+          },
+          {
+            "key": "Audiology",
+            "displayName": "Audiology",
+            "count": 1,
+            "selected": false
+          },
+          {
+            "key": "GastroIntestinal Surgery",
+            "displayName": "GastroIntestinal Surgery",
+            "count": 1,
+            "selected": false
+          },
+          {
+            "key": "Geriatrics",
+            "displayName": "Geriatrics",
+            "count": 1,
+            "selected": false
+          },
+          {
+            "key": "Infectious Disease",
+            "displayName": "Infectious Disease",
+            "count": 1,
+            "selected": false
+          },
+          {
+            "key": "Interventional Radiology",
+            "displayName": "Interventional Radiology",
+            "count": 1,
+            "selected": false
+          },
+          {
+            "key": "Lactation",
+            "displayName": "Lactation",
+            "count": 1,
+            "selected": false
+          },
+          {
+            "key": "Paediatric Endocrinology",
+            "displayName": "Paediatric Endocrinology",
+            "count": 1,
+            "selected": false
+          },
+          {
+            "key": "Paediatric Nephrology",
+            "displayName": "Paediatric Nephrology",
+            "count": 1,
+            "selected": false
+          }
+        ],
+        "priority": 5,
+        "dataType": "multi_select"
+      },
+      {
+        "name": "Practitioner Spoken Language",
+        "placeholder": "Search by Language",
+        "key": "language",
+        "facetBuckets": [
+          {
+            "key": "English",
+            "displayName": "English",
+            "count": 649,
+            "selected": false
+          },
+          {
+            "key": "Arabic",
+            "displayName": "Arabic",
+            "count": 440,
+            "selected": false
+          },
+          {
+            "key": "Hindi",
+            "displayName": "Hindi",
+            "count": 214,
+            "selected": false
+          },
+          {
+            "key": "Urdu",
+            "displayName": "Urdu",
+            "count": 100,
+            "selected": false
+          },
+          {
+            "key": "Malayalam",
+            "displayName": "Malayalam",
+            "count": 92,
+            "selected": false
+          },
+          {
+            "key": "Tamil",
+            "displayName": "Tamil",
+            "count": 69,
+            "selected": false
+          },
+          {
+            "key": "French",
+            "displayName": "French",
+            "count": 45,
+            "selected": false
+          },
+          {
+            "key": "Kannada",
+            "displayName": "Kannada",
+            "count": 43,
+            "selected": false
+          },
+          {
+            "key": "German",
+            "displayName": "German",
+            "count": 40,
+            "selected": false
+          },
+          {
+            "key": "Marathi",
+            "displayName": "Marathi",
+            "count": 34,
+            "selected": false
+          },
+          {
+            "key": "Gujarati",
+            "displayName": "Gujarati",
+            "count": 24,
+            "selected": false
+          },
+          {
+            "key": "Telugu",
+            "displayName": "Telugu",
+            "count": 21,
+            "selected": false
+          },
+          {
+            "key": "Punjabi",
+            "displayName": "Punjabi",
+            "count": 16,
+            "selected": false
+          },
+          {
+            "key": "Russian",
+            "displayName": "Russian",
+            "count": 14,
+            "selected": false
+          },
+          {
+            "key": "Farsi",
+            "displayName": "Farsi",
+            "count": 12,
+            "selected": false
+          }
+        ],
+        "priority": 6,
+        "dataType": "multi_select"
+      },
+      {
+        "name": "Distance",
+        "key": "location",
+        "min": 9.8,
+        "max": 31.7,
+        "priority": 8,
+        "dataType": "single_select"
+      }
+    ],
+    "searchText": "",
+    "currentUri": "/api/search?includeDoctors=true&includeFacets=true&includeFacility=false&includeSpeciality=false&lat=25.2597889&lon=55.2912179&page=1&pageSize=12&q=&sort=no",
+    "totalResultSize": 652,
+    "page": 1,
+    "pageSize": 12
+  }
+}
