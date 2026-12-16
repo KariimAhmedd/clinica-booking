@@ -1,0 +1,48 @@
+.avatar {
+  flex: none;
+  object-fit: cover;
+  object-position: 50% 15%;
+  background: var(--surface-sunken);
+  border-radius: var(--radius);
+}
+
+.sm {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: var(--radius-sm);
+}
+
+.md {
+  width: 4.5rem;
+  height: 4.5rem;
+}
+
+.lg {
+  width: 3.5rem;
+  height: 3.5rem;
+}
+
+.fallback {
+  display: grid;
+  place-items: center;
+  background: var(--brand-tint);
+  color: var(--brand-ink);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.sm.fallback {
+  font-size: var(--text-sm);
+}
+
+.md.fallback,
+.lg.fallback {
+  font-size: var(--text-md);
+}
+
+@media (max-width: 560px) {
+  .md {
+    width: 3.75rem;
+    height: 3.75rem;
+  }
+}
