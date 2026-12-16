@@ -1,0 +1,26 @@
+# dependencies and build output
+node_modules
+dist
+dist-ssr
+coverage
+*.tsbuildinfo
+
+# local env files hold secrets (.env.example and .env.live are safe to commit)
+.env.local
+.env.*.local
+*.rtf
+
+# logs
+*.log
+npm-debug.log*
+
+# editors and OS metadata (exFAT drives create "._name" files)
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+._*
+
+# Local Claude Code preview settings
+.claude/
+.vercel
