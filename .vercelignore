@@ -1,0 +1,11 @@
+# Never upload secrets or local-only files to Vercel.
+# (.env.live is kept: it only sets VITE_API_MODE=live for the build.)
+.env.local
+.env.*.local
+*.rtf
+._*
+.claude
+node_modules
+dist
+coverage
+.vercel

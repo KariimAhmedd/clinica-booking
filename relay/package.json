@@ -1,0 +1,13 @@
+{
+  "name": "medcare-relay",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Reads Medcare's doctor directory and schedules from a UAE IP inside Apify, for the Clinica app's live mode.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/main.js"
+  }
+}
