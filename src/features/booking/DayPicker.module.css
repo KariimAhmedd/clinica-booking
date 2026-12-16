@@ -1,0 +1,159 @@
+.scroller {
+  position: relative;
+  margin-inline: calc(var(--modal-padding, 1.5rem) * -1);
+}
+
+/* Fade the edges that have more days behind them. */
+.scroller::before,
+.scroller::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  z-index: 1;
+  width: 4.5rem;
+  pointer-events: none;
+  transition: opacity var(--duration) ease;
+}
+
+.scroller::before {
+  left: 0;
+  background: linear-gradient(to right, var(--surface) 35%, transparent);
+}
+
+.scroller::after {
+  right: 0;
+  background: linear-gradient(to left, var(--surface) 35%, transparent);
+}
+
+.scroller[data-start='true']::before,
+.scroller[data-end='true']::after {
+  opacity: 0;
+}
+
+.track {
+  display: flex;
+  gap: 0.5rem;
+  padding: 0.25rem var(--modal-padding, 1.5rem);
+  overflow-x: auto;
+  scroll-snap-type: x proximity;
+  scroll-padding-inline: var(--modal-padding, 1.5rem);
+  scrollbar-width: none;
+}
+
+.track::-webkit-scrollbar {
+  display: none;
+}
+
+.day {
+  flex: none;
+  display: grid;
+  justify-items: center;
+  align-content: center;
+  gap: 0.125rem;
+  width: 4.75rem;
+  height: 6rem;
+  padding: 0.5rem 0.25rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface);
+  scroll-snap-align: start;
+  transition:
+    background-color var(--duration-fast) ease,
+    border-color var(--duration-fast) ease,
+    color var(--duration-fast) ease;
+}
+
+@media (hover: hover) {
+  .day:hover {
+    border-color: var(--brand);
+    background: var(--brand-tint);
+  }
+}
+
+.weekday {
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.date {
+  font-size: 1.375rem;
+  font-weight: 600;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+
+.month {
+  font-size: var(--text-xs);
+  color: var(--ink-muted);
+}
+
+.count {
+  margin-top: 0.25rem;
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--brand);
+}
+
+.day[aria-checked='true'] {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: #fff;
+}
+
+.day[aria-checked='true'] .weekday,
+.day[aria-checked='true'] .month,
+.day[aria-checked='true'] .count {
+  color: rgb(255 255 255 / 0.86);
+}
+
+.day:focus-visible {
+  outline: none;
+  box-shadow: var(--focus-ring);
+}
+
+.daySkeleton {
+  flex: none;
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  margin-top: -1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: var(--shadow-raised);
+}
+
+.arrow[hidden] {
+  display: none;
+}
+
+.arrow:hover {
+  border-color: var(--ink-muted);
+}
+
+.arrowStart {
+  left: 0.5rem;
+}
+
+.arrowEnd {
+  right: 0.5rem;
+}
+
+/* Touch screens scroll with a swipe; arrows would only get in the way. */
+@media (hover: none) {
+  .arrow {
+    display: none;
+  }
+}
