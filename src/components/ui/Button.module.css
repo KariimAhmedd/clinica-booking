@@ -3,30 +3,29 @@
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  height: 2.5rem;
-  padding: 0 1.125rem;
+  height: 2.25rem;
+  padding: 0 1rem;
   border: 1px solid transparent;
   border-radius: var(--radius-sm);
-  font-weight: 600;
-  font-size: var(--text-base);
-  letter-spacing: -0.005em;
+  font-size: var(--text-sm);
+  font-weight: 500;
   white-space: nowrap;
   transition:
-    background-color var(--duration-fast) ease,
-    border-color var(--duration-fast) ease,
-    color var(--duration-fast) ease,
-    transform var(--duration-fast) ease;
+    background-color var(--duration-fast) var(--ease),
+    border-color var(--duration-fast) var(--ease),
+    color var(--duration-fast) var(--ease),
+    transform var(--duration-fast) var(--ease);
   -webkit-tap-highlight-color: transparent;
 }
 
 .button:active:not(:disabled) {
-  transform: translateY(1px);
+  transform: scale(0.98);
 }
 
 .lg {
   height: 3rem;
-  padding: 0 1.5rem;
-  border-radius: var(--radius);
+  padding: 0 1.25rem;
+  font-size: var(--text-base);
 }
 
 .fullWidth {
@@ -34,47 +33,49 @@
 }
 
 .primary {
-  background: var(--brand);
+  background: var(--accent);
   color: #fff;
 }
 
 .primary:hover:not(:disabled) {
-  background: var(--brand-hover);
+  background: var(--accent-hover);
 }
 
 .primary:active:not(:disabled) {
-  background: var(--brand-pressed);
+  background: var(--accent-pressed);
 }
 
 .primary:disabled {
-  background: var(--surface-sunken);
-  color: var(--ink-subtle);
+  background: var(--raised);
+  color: var(--text-3);
 }
 
 .primary[aria-busy='true'] {
-  background: var(--brand);
+  background: var(--accent);
   color: #fff;
   cursor: progress;
 }
 
 .secondary {
   background: var(--surface);
-  border-color: var(--line-control);
-  color: var(--ink);
+  border-color: var(--line-strong);
+  color: var(--text);
+  box-shadow: var(--shadow-sm);
 }
 
 .secondary:hover:not(:disabled) {
-  border-color: var(--ink);
+  background: var(--raised);
 }
 
 .ghost {
   background: transparent;
-  color: var(--brand);
-  padding-inline: 0.625rem;
+  color: var(--text-2);
+  padding-inline: 0.75rem;
 }
 
 .ghost:hover:not(:disabled) {
-  background: var(--brand-tint);
+  background: var(--raised);
+  color: var(--text);
 }
 
 .spinner {
@@ -93,6 +94,6 @@
   }
 
   .lg {
-    height: 3.25rem;
+    height: 3rem;
   }
 }

@@ -55,11 +55,10 @@ export function DoctorDirectory({ onBook }: DoctorDirectoryProps) {
     <section className={styles.directory} aria-labelledby="directory-title">
       <div className={styles.intro}>
         <h1 id="directory-title" className={styles.title}>
-          Find a doctor and book a visit
+          Find a doctor in Dubai and Sharjah
         </h1>
         <p className={styles.lede}>
-          Specialists at Medcare hospitals and clinics across Dubai and Sharjah. See who is free soonest, choose a time,
-          and confirm.
+          Specialists at Medcare hospitals and clinics. See who is free soonest, choose a time, and book a visit.
         </p>
       </div>
 

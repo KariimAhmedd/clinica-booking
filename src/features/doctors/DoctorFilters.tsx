@@ -57,7 +57,7 @@ export function DoctorFilters({ value, onChange, options, loading = false }: Doc
         <label htmlFor="doctor-search" className={styles.label}>
           Search
         </label>
-        <Search className={styles.searchIcon} size={18} aria-hidden="true" />
+        <Search className={styles.searchIcon} size={16} aria-hidden="true" />
         <input
           ref={searchRef}
           id="doctor-search"

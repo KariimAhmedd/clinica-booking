@@ -83,8 +83,8 @@ export function SlotPicker({ slots, selectedSlotId, onSelect, now }: SlotPickerP
   if (slots.status === 'idle') {
     return (
       <p className={styles.placeholder}>
-        <Clock size={18} aria-hidden="true" />
-        Choose a day to see available times.
+        <Clock size={16} aria-hidden="true" />
+        Choose a day to see available times
       </p>
     )
   }
@@ -94,7 +94,7 @@ export function SlotPicker({ slots, selectedSlotId, onSelect, now }: SlotPickerP
       <div className={styles.grid} aria-busy="true">
         <span className="sr-only">Loading times</span>
         {Array.from({ length: 8 }, (_, index) => (
-          <Skeleton key={index} height="2.75rem" radius="10px" />
+          <Skeleton key={index} height="2.5rem" radius="8px" />
         ))}
       </div>
     )
@@ -106,7 +106,7 @@ export function SlotPicker({ slots, selectedSlotId, onSelect, now }: SlotPickerP
         compact
         tone="danger"
         role="alert"
-        icon={<CircleExclamationPoint size={18} />}
+        icon={<CircleExclamationPoint size={16} />}
         title="Couldn’t load times"
         action={
           <Button variant="secondary" onClick={slots.reload}>
@@ -121,7 +121,7 @@ export function SlotPicker({ slots, selectedSlotId, onSelect, now }: SlotPickerP
 
   if (!slots.data.some((slot) => isBookable(slot, now))) {
     return (
-      <Notice compact icon={<CalendarX size={18} />} title="This day is fully booked">
+      <Notice compact icon={<CalendarX size={16} />} title="This day is fully booked">
         Please choose another day.
       </Notice>
     )

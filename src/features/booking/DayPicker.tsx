@@ -68,7 +68,7 @@ function DayOptions({ days, selectedDate, onSelect, labelledBy }: Omit<DayPicker
         onMouseDown={(event) => event.preventDefault()}
         hidden={edges.start}
       >
-        <ChevronLeft size={18} />
+        <ChevronLeft size={16} />
       </button>
 
       <div ref={setTrack} role="radiogroup" aria-labelledby={labelledBy} className={styles.track}>
@@ -85,10 +85,8 @@ function DayOptions({ days, selectedDate, onSelect, labelledBy }: Omit<DayPicker
             >
               <span className={styles.weekday}>{parts.weekday}</span>
               <span className={styles.date}>{parts.day}</span>
-              <span className={styles.month}>
-                {parts.month} {parts.year}
-              </span>
-              <span className={styles.count}>{slots}</span>
+              <span className={styles.month}>{parts.month}</span>
+              <span className={styles.count}>{day.slotCount} open</span>
             </button>
           )
         })}
@@ -104,7 +102,7 @@ function DayOptions({ days, selectedDate, onSelect, labelledBy }: Omit<DayPicker
         onMouseDown={(event) => event.preventDefault()}
         hidden={edges.end}
       >
-        <ChevronRight size={18} />
+        <ChevronRight size={16} />
       </button>
     </div>
   )
@@ -117,7 +115,7 @@ export function DayPicker({ days, selectedDate, onSelect, labelledBy, emptyHint 
         <div className={styles.track} aria-busy="true">
           <span className="sr-only">Loading available days</span>
           {Array.from({ length: 7 }, (_, index) => (
-            <Skeleton key={index} className={styles.daySkeleton} width="4.75rem" height="6rem" radius="12px" />
+            <Skeleton key={index} className={styles.daySkeleton} width="4.5rem" height="6rem" radius="10px" />
           ))}
         </div>
       </div>
@@ -130,7 +128,7 @@ export function DayPicker({ days, selectedDate, onSelect, labelledBy, emptyHint 
         compact
         tone="danger"
         role="alert"
-        icon={<CircleExclamationPoint size={18} />}
+        icon={<CircleExclamationPoint size={16} />}
         title="Couldn’t load available days"
         action={
           <Button variant="secondary" onClick={days.reload}>
@@ -145,7 +143,7 @@ export function DayPicker({ days, selectedDate, onSelect, labelledBy, emptyHint 
 
   if (days.data.length === 0) {
     return (
-      <Notice compact icon={<CalendarX size={18} />} title={`No open days in the next ${BOOKING_WINDOW_DAYS} days`}>
+      <Notice compact icon={<CalendarX size={16} />} title={`No open days in the next ${BOOKING_WINDOW_DAYS} days`}>
         {emptyHint}
       </Notice>
     )

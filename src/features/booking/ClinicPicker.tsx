@@ -21,7 +21,7 @@ export function ClinicPicker({ clinics, selectedId, onSelect }: ClinicPickerProp
           Clinic
         </h3>
         <p className={styles.clinicFact}>
-          <MapPin size={18} aria-hidden="true" />
+          <MapPin size={16} aria-hidden="true" />
           <span>
             <span className={styles.clinicName}>{clinic.name}</span>
             {clinic.address && <span className={styles.clinicArea}>{clinic.address}</span>}

@@ -173,8 +173,10 @@ instant for about 650 doctors. Search ignores accents and a typed "Dr".
 - Text and controls meet WCAG AA contrast. Animation is reduced when the system asks for it.
 
 **Styling.** CSS Modules with design tokens in [`src/styles/tokens.css`](src/styles/tokens.css),
-with no UI kit. Fonts are Instrument Sans and Instrument Serif, bundled with the app. Icons come
-from Lucide.
+with no UI kit. One cool neutral ramp, and the green accent kept for selections and the main
+action. Fonts are Instrument Sans for the interface and Geist Mono for times and dates, bundled
+with the app. Icons come from Lucide at one size and stroke. The visual pass followed the
+[unslop](https://github.com/heydamir/unslop) checklist by Damir Sokolovsky (CC BY 4.0).
 
 **Tooling.** Vite, React 19, TypeScript in strict mode, oxlint, Vitest and React Testing Library.
 

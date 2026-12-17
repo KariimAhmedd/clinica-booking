@@ -2,19 +2,21 @@
   flex: none;
   object-fit: cover;
   object-position: 50% 15%;
-  background: var(--surface-sunken);
-  border-radius: var(--radius);
+  background: var(--raised);
+  border-radius: var(--radius-sm);
+  /* A hairline inside the photo edge, so white backgrounds don't bleed into the page. */
+  outline: 1px solid var(--line);
+  outline-offset: -1px;
 }
 
 .sm {
   width: 2.75rem;
   height: 2.75rem;
-  border-radius: var(--radius-sm);
 }
 
 .md {
-  width: 4.5rem;
-  height: 4.5rem;
+  width: 4rem;
+  height: 4rem;
 }
 
 .lg {
@@ -25,10 +27,8 @@
 .fallback {
   display: grid;
   place-items: center;
-  background: var(--brand-tint);
-  color: var(--brand-ink);
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  color: var(--text-2);
+  font-weight: 500;
 }
 
 .sm.fallback {
@@ -42,7 +42,7 @@
 
 @media (max-width: 560px) {
   .md {
-    width: 3.75rem;
-    height: 3.75rem;
+    width: 3.5rem;
+    height: 3.5rem;
   }
 }

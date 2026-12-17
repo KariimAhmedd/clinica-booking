@@ -2,7 +2,7 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.875rem;
+  gap: 1rem;
   padding: 3rem 1.5rem;
   text-align: center;
 }
@@ -10,15 +10,15 @@
 .icon {
   display: grid;
   place-items: center;
-  width: 3rem;
-  height: 3rem;
-  border-radius: 50%;
-  background: var(--surface-sunken);
-  color: var(--ink-muted);
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: var(--radius);
+  background: var(--raised);
+  color: var(--text-2);
 }
 
 .danger .icon {
-  background: var(--danger-tint);
+  background: var(--danger-soft);
   color: var(--danger);
 }
 
@@ -29,16 +29,13 @@
 }
 
 .title {
-  font-weight: 600;
+  font-weight: 500;
   font-size: var(--text-md);
 }
 
 .body {
-  color: var(--ink-muted);
-}
-
-.action {
-  margin-top: 0.25rem;
+  font-size: var(--text-sm);
+  color: var(--text-2);
 }
 
 /* Inline version inside the booking modal */
@@ -49,20 +46,20 @@
   flex-wrap: wrap;
   align-items: center;
   gap: 0.75rem;
-  padding: 0.875rem 1rem;
+  padding: 0.75rem 1rem;
   text-align: left;
-  background: var(--paper);
+  background: var(--raised);
   border-radius: var(--radius);
 }
 
 .compact.danger {
-  background: var(--danger-tint);
+  background: var(--danger-soft);
 }
 
 .compact .icon {
   width: 2rem;
   height: 2rem;
-  flex: none;
+  border-radius: 6px;
   background: var(--surface);
 }
 
@@ -74,10 +71,6 @@
 
 .compact .title {
   font-size: var(--text-base);
-}
-
-.compact .body {
-  font-size: var(--text-sm);
 }
 
 .compact .action {

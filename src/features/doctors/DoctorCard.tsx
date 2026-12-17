@@ -19,9 +19,30 @@ function clinicSummary(doctor: Doctor, preferred?: string) {
   return { name: first?.name ?? 'No clinic listed', others: Math.max(0, doctor.clinics.length - 1) }
 }
 
+/** "Today at 4:20 PM" → day "Today at", time "4:20 PM", so the time can be set in the schedule face. */
+function splitNextSlot(moment: string) {
+  const text = formatNextSlot(moment)
+  const at = text.lastIndexOf(' at ')
+  return { day: text.slice(0, at + ' at'.length), time: text.slice(at + ' at '.length) }
+}
+
 function languageSummary(languages: string[]): string {
   const shown = languages.slice(0, 3).join(', ')
   return languages.length > 3 ? `${shown} + ${languages.length - 3}` : shown
+}
+
+function NextSlot({ moment }: { moment: string }) {
+  const { day, time } = splitNextSlot(moment)
+  return (
+    <span className={styles.nextValue}>
+      <span>
+        {day}{' '}
+        <time className={styles.clock} dateTime={moment}>
+          {time}
+        </time>
+      </span>
+    </span>
+  )
 }
 
 export function DoctorCard({ doctor, preferredClinic, onBook }: DoctorCardProps) {
@@ -41,13 +62,13 @@ export function DoctorCard({ doctor, preferredClinic, onBook }: DoctorCardProps)
         {/* oxlint-disable-next-line jsx-a11y/no-redundant-roles */}
         <ul className={styles.meta} role="list">
           <li>
-            <MapPin size={15} aria-hidden="true" />
+            <MapPin size={16} aria-hidden="true" />
             <span className={styles.truncate}>{clinics.name}</span>
             {clinics.others > 0 && <span className={styles.more}>+ {clinics.others} more</span>}
           </li>
           {doctor.languages.length > 0 && (
             <li>
-              <Languages size={15} aria-hidden="true" />
+              <Languages size={16} aria-hidden="true" />
               <span className={styles.truncate}>
                 <span className="sr-only">Speaks </span>
                 {languageSummary(doctor.languages)}
@@ -61,12 +82,13 @@ export function DoctorCard({ doctor, preferredClinic, onBook }: DoctorCardProps)
         {doctor.nextAvailableAt ? (
           <p className={styles.next}>
             <span className={styles.nextLabel}>Next available</span>
-            <span className={styles.nextValue}>{formatNextSlot(doctor.nextAvailableAt)}</span>
+            <NextSlot moment={doctor.nextAvailableAt} />
           </p>
         ) : (
           <p className={`${styles.next} ${styles.nextNone}`}>No open times in the next 30 days</p>
         )}
         <Button
+          variant="secondary"
           className={styles.book}
           aria-label={`Book an appointment with ${doctor.name}`}
           onClick={() => onBook(doctor)}

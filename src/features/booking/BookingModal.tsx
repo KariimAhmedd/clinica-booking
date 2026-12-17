@@ -113,7 +113,7 @@ function BookingFlow({ doctor, preferredClinic, onClose }: BookingFlowProps) {
           <p className={styles.doctorTitle}>{describeRole(doctor)}</p>
         </div>
         <button type="button" className={styles.close} onClick={onClose} aria-label="Close">
-          <X size={20} aria-hidden="true" />
+          <X size={16} aria-hidden="true" />
         </button>
       </header>
 
@@ -162,7 +162,7 @@ function BookingFlow({ doctor, preferredClinic, onClose }: BookingFlowProps) {
             )}
           </fieldset>
         ) : (
-          <Notice icon={<CircleExclamationPoint size={22} />} title="Online booking isn’t available">
+          <Notice icon={<CircleExclamationPoint size={16} />} title="Online booking isn’t available">
             This doctor has no clinic open for online booking.
           </Notice>
         )}
@@ -174,7 +174,7 @@ function BookingFlow({ doctor, preferredClinic, onClose }: BookingFlowProps) {
             compact
             tone="danger"
             role="alert"
-            icon={<CircleExclamationPoint size={18} />}
+            icon={<CircleExclamationPoint size={16} />}
             title={slotWasTaken ? 'That time was just taken' : "We couldn’t confirm your booking"}
             action={
               slotWasTaken ? undefined : (
@@ -194,7 +194,7 @@ function BookingFlow({ doctor, preferredClinic, onClose }: BookingFlowProps) {
               <>
                 <span className={styles.summaryLabel}>Your appointment</span>
                 <span className={styles.summaryValue}>
-                  {formatDay(state.date)} at {formatTime(selectedSlot.startsAt)}
+                  {formatDay(state.date)} at <span className={styles.clock}>{formatTime(selectedSlot.startsAt)}</span>
                 </span>
               </>
             ) : (

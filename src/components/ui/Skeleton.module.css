@@ -1,9 +1,10 @@
+/* Shown only while something is actually loading, so a slow, neutral sweep. */
 .skeleton {
   display: block;
-  border-radius: 6px;
-  background: linear-gradient(90deg, var(--surface-sunken) 25%, #f7f6f2 45%, var(--surface-sunken) 65%);
+  border-radius: 4px;
+  background: linear-gradient(90deg, var(--raised) 25%, #f7f8f8 45%, var(--raised) 65%);
   background-size: 300% 100%;
-  animation: shimmer 1.6s ease-in-out infinite;
+  animation: shimmer 1.8s var(--ease) infinite;
 }
 
 @keyframes shimmer {

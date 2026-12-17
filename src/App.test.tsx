@@ -39,7 +39,8 @@ describe('Booking an appointment', () => {
     const heading = await within(dialog).findByRole('heading', { name: 'You’re booked' })
     expect(heading).toHaveFocus()
     expect(within(dialog).getByText(/^MC-[A-Z0-9]{6}$/)).toBeInTheDocument()
-    expect(within(dialog).getByText(`${slot.textContent} (UAE time)`)).toBeInTheDocument()
+    expect(within(dialog).getByText(slot.textContent!)).toBeInTheDocument()
+    expect(within(dialog).getByText('UAE time')).toBeInTheDocument()
 
     await user.click(within(dialog).getByRole('button', { name: 'Done' }))
     expect(screen.queryByRole('dialog')).not.toBeInTheDocument()

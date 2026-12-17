@@ -37,7 +37,7 @@ export function Button({
       aria-busy={loading || undefined}
       {...rest}
     >
-      {loading ? <LoaderCircle className={styles.spinner} size={18} aria-hidden="true" /> : icon}
+      {loading ? <LoaderCircle className={styles.spinner} size={16} aria-hidden="true" /> : icon}
       <span>{loading && loadingLabel ? loadingLabel : children}</span>
     </button>
   )

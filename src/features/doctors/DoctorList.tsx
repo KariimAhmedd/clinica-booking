@@ -19,16 +19,16 @@ interface DoctorListProps {
   onClearFilters: () => void
 }
 
-function DoctorCardSkeleton() {
+function DoctorRowSkeleton() {
   return (
-    <div className={styles.skeletonCard}>
-      <Skeleton width="4.5rem" height="4.5rem" radius="12px" />
+    <div className={styles.skeletonRow}>
+      <Skeleton width="4rem" height="4rem" radius="8px" />
       <div className={styles.skeletonText}>
-        <Skeleton width="42%" height="1.1rem" />
-        <Skeleton width="30%" height="0.9rem" />
-        <Skeleton width="58%" height="0.8rem" />
+        <Skeleton width="40%" height="1rem" />
+        <Skeleton width="28%" height="0.75rem" />
+        <Skeleton width="56%" height="0.75rem" />
       </div>
-      <Skeleton className={styles.skeletonButton} width="6.5rem" height="2.5rem" radius="8px" />
+      <Skeleton className={styles.skeletonButton} width="11rem" height="2.25rem" radius="8px" />
     </div>
   )
 }
@@ -46,10 +46,10 @@ export function DoctorList({
 }: DoctorListProps) {
   if (status === 'loading' || status === 'idle') {
     return (
-      <div className={styles.list} aria-busy="true">
+      <div className={styles.panel} aria-busy="true">
         <span className="sr-only">Loading doctors</span>
         {Array.from({ length: 5 }, (_, index) => (
-          <DoctorCardSkeleton key={index} />
+          <DoctorRowSkeleton key={index} />
         ))}
       </div>
     )
@@ -61,7 +61,7 @@ export function DoctorList({
         <Notice
           tone="danger"
           role="alert"
-          icon={<CircleExclamationPoint size={22} />}
+          icon={<CircleExclamationPoint size={16} />}
           title="We couldn’t load the doctors"
           action={
             <Button variant="secondary" icon={<RotateCw size={16} aria-hidden="true" />} onClick={onRetry}>
@@ -79,7 +79,7 @@ export function DoctorList({
     return (
       <div className={styles.panel}>
         <Notice
-          icon={<SearchX size={22} />}
+          icon={<SearchX size={16} />}
           title="No doctors match your search"
           action={
             <Button variant="secondary" onClick={onClearFilters}>
